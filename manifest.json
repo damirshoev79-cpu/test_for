@@ -26,15 +26,15 @@
       "url": "https://github.com/damirshoev79-cpu/test_for/blob/bd1a68b11cef9fa3c6ab6a9b9a7ebab38a7b08d3/tests/t_va_mri.json"
     },
     {
-      "id": "3",
-      "name": "Практика",
-      "teacher" : "",
-      "url": "https://damirshoev79-cpu.github.io/test_for/tests/behatarii_shabakaho.json"
+      "id": "5",
+      "name": "С++,С#",
+      "teacher" : "Кадамшоев Н.У",
+      "url": "https://github.com/damirshoev79-cpu/test_for/blob/693d7035908c9deed063b65ee6e2727429a16538/tests/c_sharp_142.json"
     },
     {
-      "id": "3",
-      "name": "Практика",
-      "teacher" : "",
+      "id": "6",
+      "name": "Архитектура",
+      "teacher" : "Гадоев.Н",
       "url": "https://damirshoev79-cpu.github.io/test_for/tests/behatarii_shabakaho.json"
     },
   ],
