@@ -13,5 +13,11 @@
       "teacher" : "",
       "url": "https://damirshoev79-cpu.github.io/test_for/tests/tahlili_iqtisodid.json"
     },
+    {
+      "id": "3",
+      "name": "Практика"
+      "teacher" : "",
+      "url":"https://damirshoev79-cpu.github.io/test_for/tests/behatarii_shabakaho.json"
+    },
   ],
 }
