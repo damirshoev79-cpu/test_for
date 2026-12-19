@@ -1,0 +1,5391 @@
+{
+  "teacher": null,
+  "test_name": "ТЕСТИ ИМТИҲОН КУРСИ 4",
+  "total_questions": 203,
+  "single_choice_count": 100,
+  "multiple_choice_count": 53,
+  "matching_count": 50,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Could you tell me where ______?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "is Green & Co+"
+        },
+        {
+          "key": "B",
+          "text": "the is library"
+        },
+        {
+          "key": "C",
+          "text": "if the library"
+        },
+        {
+          "key": "D",
+          "text": "the Green & Co"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: The dean asked them to go _________ the classroom.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "to+"
+        },
+        {
+          "key": "B",
+          "text": "in"
+        },
+        {
+          "key": "C",
+          "text": "outs"
+        },
+        {
+          "key": "D",
+          "text": "an"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "question": "Ба ҷойи  тирча  калимаи  заруриро  гузоред: The students ________studying at the University.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "are+"
+        },
+        {
+          "key": "B",
+          "text": "was"
+        },
+        {
+          "key": "C",
+          "text": "been"
+        },
+        {
+          "key": "D",
+          "text": "wasn’t"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: It  _________from Rossexport.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "is an offer+"
+        },
+        {
+          "key": "B",
+          "text": "offer"
+        },
+        {
+          "key": "C",
+          "text": "are offer"
+        },
+        {
+          "key": "D",
+          "text": "letters"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: There   are a lot of …. in my bookshelf.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "books+"
+        },
+        {
+          "key": "B",
+          "text": "pen"
+        },
+        {
+          "key": "C",
+          "text": "pencil"
+        },
+        {
+          "key": "D",
+          "text": "copybook"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: The book  ____ on the table and my pen _____in the bag.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "is/ isn’t+"
+        },
+        {
+          "key": "B",
+          "text": "an / their"
+        },
+        {
+          "key": "C",
+          "text": "a / an"
+        },
+        {
+          "key": "D",
+          "text": "the /a"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: __________are playing football in the stadium.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "children+"
+        },
+        {
+          "key": "B",
+          "text": "child"
+        },
+        {
+          "key": "C",
+          "text": "boy"
+        },
+        {
+          "key": "D",
+          "text": "books"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: _______there many offers on the table?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Are+"
+        },
+        {
+          "key": "B",
+          "text": "like"
+        },
+        {
+          "key": "C",
+          "text": "did"
+        },
+        {
+          "key": "D",
+          "text": "fell"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: _____there any paper on the table?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Is+"
+        },
+        {
+          "key": "B",
+          "text": "like"
+        },
+        {
+          "key": "C",
+          "text": "am"
+        },
+        {
+          "key": "D",
+          "text": "not"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: They ______five companies.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "have+"
+        },
+        {
+          "key": "B",
+          "text": "has"
+        },
+        {
+          "key": "C",
+          "text": "read"
+        },
+        {
+          "key": "D",
+          "text": "had too"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: He______ two engineers in his office.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "has+"
+        },
+        {
+          "key": "B",
+          "text": "to had"
+        },
+        {
+          "key": "C",
+          "text": "have"
+        },
+        {
+          "key": "D",
+          "text": "done"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Where is _______your new factory?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "situated+"
+        },
+        {
+          "key": "B",
+          "text": "putting"
+        },
+        {
+          "key": "C",
+          "text": "are"
+        },
+        {
+          "key": "D",
+          "text": "is"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: She was the president ….. our______.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "of\\ company+"
+        },
+        {
+          "key": "B",
+          "text": "in\\ company"
+        },
+        {
+          "key": "C",
+          "text": "of the door"
+        },
+        {
+          "key": "D",
+          "text": "off \\company"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: _____  is  your office?  It is in the center of Moscow.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "where+"
+        },
+        {
+          "key": "B",
+          "text": "who"
+        },
+        {
+          "key": "C",
+          "text": "why"
+        },
+        {
+          "key": "D",
+          "text": "when"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: _______ will you leave the biology and chemistry faculty?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "when+"
+        },
+        {
+          "key": "B",
+          "text": "where"
+        },
+        {
+          "key": "C",
+          "text": "what"
+        },
+        {
+          "key": "D",
+          "text": "who"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: _______does your friend study?.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "where+"
+        },
+        {
+          "key": "B",
+          "text": "who"
+        },
+        {
+          "key": "C",
+          "text": "why not"
+        },
+        {
+          "key": "D",
+          "text": "what"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: _______you and all engineers in their factory?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "are+"
+        },
+        {
+          "key": "B",
+          "text": "is"
+        },
+        {
+          "key": "C",
+          "text": "am"
+        },
+        {
+          "key": "D",
+          "text": "was"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: …… are our ……",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "these\\tools+"
+        },
+        {
+          "key": "B",
+          "text": "that \\ tool"
+        },
+        {
+          "key": "C",
+          "text": "the\\ tolls"
+        },
+        {
+          "key": "D",
+          "text": "this\\ talks"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: I do not like going to ______cinema.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "the+"
+        },
+        {
+          "key": "B",
+          "text": "an"
+        },
+        {
+          "key": "C",
+          "text": "a"
+        },
+        {
+          "key": "D",
+          "text": "is"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: There is_______ very good cinema near my house.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "a+"
+        },
+        {
+          "key": "B",
+          "text": "the"
+        },
+        {
+          "key": "C",
+          "text": "an"
+        },
+        {
+          "key": "D",
+          "text": "very"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Mr. Bell _________ to the cinema last week.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "didn’t go+"
+        },
+        {
+          "key": "B",
+          "text": "don’t go"
+        },
+        {
+          "key": "C",
+          "text": "didn’t went"
+        },
+        {
+          "key": "D",
+          "text": "doesn’t"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: ______ you ever _____ Chines food?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Have/eaten+"
+        },
+        {
+          "key": "B",
+          "text": "Have/ate"
+        },
+        {
+          "key": "C",
+          "text": "went"
+        },
+        {
+          "key": "D",
+          "text": "Has/eat"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: When _____ Mr. Blake _______ contract?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "did/make+"
+        },
+        {
+          "key": "B",
+          "text": "do/made"
+        },
+        {
+          "key": "C",
+          "text": "did/played"
+        },
+        {
+          "key": "D",
+          "text": "did/done"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: ____you like ______English book?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do/an+"
+        },
+        {
+          "key": "B",
+          "text": "are/some"
+        },
+        {
+          "key": "C",
+          "text": "the /good"
+        },
+        {
+          "key": "D",
+          "text": "do/anybody"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "question": "The Past Indefinite Tense.     I _____ there by car.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "went+"
+        },
+        {
+          "key": "B",
+          "text": "go"
+        },
+        {
+          "key": "C",
+          "text": "gone"
+        },
+        {
+          "key": "D",
+          "text": "goes"
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Have you got _________ brothers?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "any+"
+        },
+        {
+          "key": "B",
+          "text": "some"
+        },
+        {
+          "key": "C",
+          "text": "the"
+        },
+        {
+          "key": "D",
+          "text": "much"
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: The buildings in London are _________the buildings in New York.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "older than+"
+        },
+        {
+          "key": "B",
+          "text": "more older than"
+        },
+        {
+          "key": "C",
+          "text": "much old than"
+        },
+        {
+          "key": "D",
+          "text": "old"
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Vienna is __________ city in Austria.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "the most beautiful+"
+        },
+        {
+          "key": "B",
+          "text": "the beautiful lest"
+        },
+        {
+          "key": "C",
+          "text": "more beautiful than"
+        },
+        {
+          "key": "D",
+          "text": "bigger than"
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: This hotel is very good. It's __________ hotel in London.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "the best+"
+        },
+        {
+          "key": "B",
+          "text": "the good"
+        },
+        {
+          "key": "C",
+          "text": "nice"
+        },
+        {
+          "key": "D",
+          "text": "the better"
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: I ____a jumper and a jacket because it's cold today.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "am wearing+"
+        },
+        {
+          "key": "B",
+          "text": "is wearing"
+        },
+        {
+          "key": "C",
+          "text": "wearing"
+        },
+        {
+          "key": "D",
+          "text": "wore"
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: ________ Voronin _____ today?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Does/work+"
+        },
+        {
+          "key": "B",
+          "text": "Is/working"
+        },
+        {
+          "key": "C",
+          "text": "Do/work"
+        },
+        {
+          "key": "D",
+          "text": "Do"
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Look, it's very cloudy. It __________.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "’s going to rain+"
+        },
+        {
+          "key": "B",
+          "text": "rainy"
+        },
+        {
+          "key": "C",
+          "text": "raining:"
+        },
+        {
+          "key": "D",
+          "text": "sunny"
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: When _____ Mr. Bell _____ with her friend in Madrid?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "is/going to stay+"
+        },
+        {
+          "key": "B",
+          "text": "—/is going to stay"
+        },
+        {
+          "key": "C",
+          "text": "does/going to stay"
+        },
+        {
+          "key": "D",
+          "text": "going / to"
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: I'm going to Egypt ____the pyramids.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "seeing+"
+        },
+        {
+          "key": "B",
+          "text": "going"
+        },
+        {
+          "key": "C",
+          "text": "going to see"
+        },
+        {
+          "key": "D",
+          "text": "having"
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: _________ did you buy your jacket from? At a shop in town.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Where+"
+        },
+        {
+          "key": "B",
+          "text": "Why"
+        },
+        {
+          "key": "C",
+          "text": "When"
+        },
+        {
+          "key": "D",
+          "text": "Who"
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: 'How much did you pay for chemical equipment’s?' ____.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "800+"
+        },
+        {
+          "key": "B",
+          "text": "many"
+        },
+        {
+          "key": "C",
+          "text": "money"
+        },
+        {
+          "key": "D",
+          "text": "three"
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Mr. Bell had breakfast ________ ago?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "three hours+"
+        },
+        {
+          "key": "B",
+          "text": "three"
+        },
+        {
+          "key": "C",
+          "text": "7.30 a.m."
+        },
+        {
+          "key": "D",
+          "text": "last day"
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Olivia __________ to Rome.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "has never been+"
+        },
+        {
+          "key": "B",
+          "text": "has ever been"
+        },
+        {
+          "key": "C",
+          "text": "hasn't never been"
+        },
+        {
+          "key": "D",
+          "text": "go"
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: That _______ an office.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "is+"
+        },
+        {
+          "key": "B",
+          "text": "am"
+        },
+        {
+          "key": "C",
+          "text": "are"
+        },
+        {
+          "key": "D",
+          "text": "were"
+        },
+        {
+          "key": "E",
+          "text": "worker"
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: There ______ many letters on the table.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "are+"
+        },
+        {
+          "key": "B",
+          "text": "am"
+        },
+        {
+          "key": "C",
+          "text": "is"
+        },
+        {
+          "key": "D",
+          "text": "worker"
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Mr. Voronin and Mr. Bale are   ___________.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "businessmen+"
+        },
+        {
+          "key": "B",
+          "text": "student"
+        },
+        {
+          "key": "C",
+          "text": "doctor"
+        },
+        {
+          "key": "D",
+          "text": "worker"
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: All the businessmen are very ________.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "busy+"
+        },
+        {
+          "key": "B",
+          "text": "slow"
+        },
+        {
+          "key": "C",
+          "text": "worker"
+        },
+        {
+          "key": "D",
+          "text": "busier"
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: _________ did you buy your jacket? Last week.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "When+"
+        },
+        {
+          "key": "B",
+          "text": "Why"
+        },
+        {
+          "key": "C",
+          "text": "Where"
+        },
+        {
+          "key": "D",
+          "text": "Whose"
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: ________ do you live ? “I live in Moscow”.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Where+"
+        },
+        {
+          "key": "B",
+          "text": "Why"
+        },
+        {
+          "key": "C",
+          "text": "When"
+        },
+        {
+          "key": "D",
+          "text": "Who"
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: I  _______ two brothers.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "have+"
+        },
+        {
+          "key": "B",
+          "text": "has"
+        },
+        {
+          "key": "C",
+          "text": "had"
+        },
+        {
+          "key": "D",
+          "text": "were"
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Mr. Petrov ______   a businessman.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "is+"
+        },
+        {
+          "key": "B",
+          "text": "are"
+        },
+        {
+          "key": "C",
+          "text": "am"
+        },
+        {
+          "key": "D",
+          "text": "were"
+        },
+        {
+          "key": "E",
+          "text": "been"
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: ________ Philip Blake_____ yesterday?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Did/work+"
+        },
+        {
+          "key": "B",
+          "text": "Is/working"
+        },
+        {
+          "key": "C",
+          "text": "Does/works"
+        },
+        {
+          "key": "D",
+          "text": "do/work"
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: I am the______ course student of chemistry and biology Faculty.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "first+"
+        },
+        {
+          "key": "B",
+          "text": "third"
+        },
+        {
+          "key": "C",
+          "text": "seconds"
+        },
+        {
+          "key": "D",
+          "text": "fourth"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Mr. Bale is talking to a __________ in the hotel.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "receptionist+"
+        },
+        {
+          "key": "B",
+          "text": "pupil"
+        },
+        {
+          "key": "C",
+          "text": "doctor"
+        },
+        {
+          "key": "D",
+          "text": "barber"
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Jack did his homework______.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "on time+"
+        },
+        {
+          "key": "B",
+          "text": "tomorrow"
+        },
+        {
+          "key": "C",
+          "text": "next"
+        },
+        {
+          "key": "D",
+          "text": "next day"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: John doesn’t_____ much money as a waiter.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "earn+"
+        },
+        {
+          "key": "B",
+          "text": "take"
+        },
+        {
+          "key": "C",
+          "text": "win"
+        },
+        {
+          "key": "D",
+          "text": "like"
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "question": "Ба  ҷойи  тирча  калимаи  заруриро  гузоред: Mr. Lavrov is a company ….  .",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "manager+"
+        },
+        {
+          "key": "B",
+          "text": "office"
+        },
+        {
+          "key": "C",
+          "text": "study"
+        },
+        {
+          "key": "D",
+          "text": "manager"
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: It’s lovely day, ______?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "isn’t it+"
+        },
+        {
+          "key": "B",
+          "text": "does it"
+        },
+        {
+          "key": "C",
+          "text": "is it"
+        },
+        {
+          "key": "D",
+          "text": "it is"
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: John ______ your school, wasn’t he?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "was at+"
+        },
+        {
+          "key": "B",
+          "text": "wasn’t at"
+        },
+        {
+          "key": "C",
+          "text": "want to"
+        },
+        {
+          "key": "D",
+          "text": "were not"
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: We meet them _______ the end of the month.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "at+"
+        },
+        {
+          "key": "B",
+          "text": "In"
+        },
+        {
+          "key": "C",
+          "text": "on"
+        },
+        {
+          "key": "D",
+          "text": "into"
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: We met them _________ the airport.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "at+"
+        },
+        {
+          "key": "B",
+          "text": "in"
+        },
+        {
+          "key": "C",
+          "text": "on"
+        },
+        {
+          "key": "D",
+          "text": "into"
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Go to the end of _____ Street.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "the+"
+        },
+        {
+          "key": "B",
+          "text": "in"
+        },
+        {
+          "key": "C",
+          "text": "on"
+        },
+        {
+          "key": "D",
+          "text": "into"
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: My birthday is ________ February.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "on+"
+        },
+        {
+          "key": "B",
+          "text": "at"
+        },
+        {
+          "key": "C",
+          "text": "in"
+        },
+        {
+          "key": "D",
+          "text": "into"
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: I have got__________English journals at home.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "some+"
+        },
+        {
+          "key": "B",
+          "text": "any"
+        },
+        {
+          "key": "C",
+          "text": "on"
+        },
+        {
+          "key": "D",
+          "text": "an"
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: They are working in__________garden.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "their+"
+        },
+        {
+          "key": "B",
+          "text": "they"
+        },
+        {
+          "key": "C",
+          "text": "theirs"
+        },
+        {
+          "key": "D",
+          "text": "them"
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Can you give me their address? I don’t know _______address.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "their+"
+        },
+        {
+          "key": "B",
+          "text": "them"
+        },
+        {
+          "key": "C",
+          "text": "him"
+        },
+        {
+          "key": "D",
+          "text": "the"
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Did you remember _______ .",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "me+"
+        },
+        {
+          "key": "B",
+          "text": "mine"
+        },
+        {
+          "key": "C",
+          "text": "my"
+        },
+        {
+          "key": "D",
+          "text": "they"
+        }
+      ]
+    },
+    {
+      "number": 63,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: The company has offices in many places, but____ head office is in New York.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "it’s+"
+        },
+        {
+          "key": "B",
+          "text": "it"
+        },
+        {
+          "key": "C",
+          "text": "his"
+        },
+        {
+          "key": "D",
+          "text": "they"
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Where _________he live?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "does+"
+        },
+        {
+          "key": "B",
+          "text": "Do"
+        },
+        {
+          "key": "C",
+          "text": "have Did"
+        },
+        {
+          "key": "D",
+          "text": "Doesn’t"
+        }
+      ]
+    },
+    {
+      "number": 65,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: What kind of dishes _______ you usually eat for breakfast?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "do+"
+        },
+        {
+          "key": "B",
+          "text": "does"
+        },
+        {
+          "key": "C",
+          "text": "has Did"
+        },
+        {
+          "key": "D",
+          "text": "doesn’t"
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Who __________you that I am here?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "said+"
+        },
+        {
+          "key": "B",
+          "text": "saying"
+        },
+        {
+          "key": "C",
+          "text": "asking"
+        },
+        {
+          "key": "D",
+          "text": "Will"
+        }
+      ]
+    },
+    {
+      "number": 67,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: I _______ know Russian language better than you.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "don’t+"
+        },
+        {
+          "key": "B",
+          "text": "Does"
+        },
+        {
+          "key": "C",
+          "text": "Did"
+        },
+        {
+          "key": "D",
+          "text": "Will"
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: We ________ the work at 8 o’clock every day.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "begin+"
+        },
+        {
+          "key": "B",
+          "text": "begin to"
+        },
+        {
+          "key": "C",
+          "text": "am begin"
+        },
+        {
+          "key": "D",
+          "text": "Will begin"
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Would you like ________ cup of tea?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "a+"
+        },
+        {
+          "key": "B",
+          "text": "an"
+        },
+        {
+          "key": "C",
+          "text": "the"
+        },
+        {
+          "key": "D",
+          "text": "any"
+        }
+      ]
+    },
+    {
+      "number": 70,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: She ________ a red dress.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "has+"
+        },
+        {
+          "key": "B",
+          "text": "is"
+        },
+        {
+          "key": "C",
+          "text": "have got"
+        },
+        {
+          "key": "D",
+          "text": "have"
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: His name_________ Taylor.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "is+"
+        },
+        {
+          "key": "B",
+          "text": "you"
+        },
+        {
+          "key": "C",
+          "text": "are"
+        },
+        {
+          "key": "D",
+          "text": "do"
+        }
+      ]
+    },
+    {
+      "number": 72,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Her Parents   ________ Pensioners.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "are+"
+        },
+        {
+          "key": "B",
+          "text": "isn’t"
+        },
+        {
+          "key": "C",
+          "text": "you"
+        },
+        {
+          "key": "D",
+          "text": "do"
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: He _________at the University yesterday.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "was+"
+        },
+        {
+          "key": "B",
+          "text": "are"
+        },
+        {
+          "key": "C",
+          "text": "were"
+        },
+        {
+          "key": "D",
+          "text": "is"
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "question": "Ба  ҷойи  тирча  калимаи  заруриро  гузоред: My office is not_______ from my flat.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "far+"
+        },
+        {
+          "key": "B",
+          "text": "for"
+        },
+        {
+          "key": "C",
+          "text": "forget"
+        },
+        {
+          "key": "D",
+          "text": "forever"
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: We often _________ English with our teacher.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "speak+"
+        },
+        {
+          "key": "B",
+          "text": "speaker"
+        },
+        {
+          "key": "C",
+          "text": "speaks"
+        },
+        {
+          "key": "D",
+          "text": "spoken"
+        }
+      ]
+    },
+    {
+      "number": 76,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: What is your friend _________?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "doing+"
+        },
+        {
+          "key": "B",
+          "text": "does"
+        },
+        {
+          "key": "C",
+          "text": "do"
+        },
+        {
+          "key": "D",
+          "text": "done"
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Please come __________ the room.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "into+"
+        },
+        {
+          "key": "B",
+          "text": "off"
+        },
+        {
+          "key": "C",
+          "text": "on"
+        },
+        {
+          "key": "D",
+          "text": "at"
+        }
+      ]
+    },
+    {
+      "number": 78,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Please put your book __________ your briefcase.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "into+"
+        },
+        {
+          "key": "B",
+          "text": "it"
+        },
+        {
+          "key": "C",
+          "text": "out of"
+        },
+        {
+          "key": "D",
+          "text": "off"
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: ___________ are they looking at?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "what+"
+        },
+        {
+          "key": "B",
+          "text": "how"
+        },
+        {
+          "key": "C",
+          "text": "whose"
+        },
+        {
+          "key": "D",
+          "text": "when"
+        }
+      ]
+    },
+    {
+      "number": 80,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: She is _________ her notebook out of her bag.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "taking+"
+        },
+        {
+          "key": "B",
+          "text": "takes"
+        },
+        {
+          "key": "C",
+          "text": "took"
+        },
+        {
+          "key": "D",
+          "text": "taken"
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: She ________ two foreign languages-English and Russian.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "knows+"
+        },
+        {
+          "key": "B",
+          "text": "knew"
+        },
+        {
+          "key": "C",
+          "text": "know"
+        },
+        {
+          "key": "D",
+          "text": "is knowing"
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: We haven’t got ________offers from British companies.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "any+"
+        },
+        {
+          "key": "B",
+          "text": "any’s"
+        },
+        {
+          "key": "C",
+          "text": "anybody"
+        },
+        {
+          "key": "D",
+          "text": "spoken"
+        }
+      ]
+    },
+    {
+      "number": 83,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: She __________ a teacher after graduating the university.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "becomes+"
+        },
+        {
+          "key": "B",
+          "text": "become"
+        },
+        {
+          "key": "C",
+          "text": "became"
+        },
+        {
+          "key": "D",
+          "text": "to become"
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: He translates very ________ letters into English.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "many+"
+        },
+        {
+          "key": "B",
+          "text": "a few"
+        },
+        {
+          "key": "C",
+          "text": "much"
+        },
+        {
+          "key": "D",
+          "text": "very much"
+        }
+      ]
+    },
+    {
+      "number": 85,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: She is a secretary. ________ name is Nina.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "her+"
+        },
+        {
+          "key": "B",
+          "text": "she"
+        },
+        {
+          "key": "C",
+          "text": "his"
+        },
+        {
+          "key": "D",
+          "text": "my"
+        },
+        {
+          "key": "E",
+          "text": "he"
+        }
+      ]
+    },
+    {
+      "number": 86,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Whose __________ are these?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "offers+"
+        },
+        {
+          "key": "B",
+          "text": "pencil"
+        },
+        {
+          "key": "C",
+          "text": "office"
+        },
+        {
+          "key": "D",
+          "text": "dog"
+        }
+      ]
+    },
+    {
+      "number": 87,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Gulru_________ to put on a raincoat.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "wants+"
+        },
+        {
+          "key": "B",
+          "text": "want"
+        },
+        {
+          "key": "C",
+          "text": "is want"
+        },
+        {
+          "key": "D",
+          "text": "was want"
+        }
+      ]
+    },
+    {
+      "number": 88,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Lavrov has got __________good pictures of London.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "some+"
+        },
+        {
+          "key": "B",
+          "text": "any"
+        },
+        {
+          "key": "C",
+          "text": "woman’s"
+        },
+        {
+          "key": "D",
+          "text": "She"
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: He took _________ books and went away.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "his+"
+        },
+        {
+          "key": "B",
+          "text": "I"
+        },
+        {
+          "key": "C",
+          "text": "them"
+        },
+        {
+          "key": "D",
+          "text": "me"
+        }
+      ]
+    },
+    {
+      "number": 90,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: That is ________ car.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "a nice+"
+        },
+        {
+          "key": "B",
+          "text": "old"
+        },
+        {
+          "key": "C",
+          "text": "good"
+        },
+        {
+          "key": "D",
+          "text": "easy"
+        }
+      ]
+    },
+    {
+      "number": 91,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: I am from Tajikistan, ___language is Tajik.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "my+"
+        },
+        {
+          "key": "B",
+          "text": "theirs"
+        },
+        {
+          "key": "C",
+          "text": "he"
+        },
+        {
+          "key": "D",
+          "text": "her"
+        }
+      ]
+    },
+    {
+      "number": 92,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: There are many ___ in England.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "cities+"
+        },
+        {
+          "key": "B",
+          "text": "shop"
+        },
+        {
+          "key": "C",
+          "text": "chair"
+        },
+        {
+          "key": "D",
+          "text": "mountain"
+        }
+      ]
+    },
+    {
+      "number": 93,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: The competition ________at 11 o’clock yesterday.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "finished+"
+        },
+        {
+          "key": "B",
+          "text": "finishes"
+        },
+        {
+          "key": "C",
+          "text": "is finish"
+        },
+        {
+          "key": "D",
+          "text": "finishess"
+        }
+      ]
+    },
+    {
+      "number": 94,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: All the ________of this factory _________in the office.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "workers\\ are+"
+        },
+        {
+          "key": "B",
+          "text": "workers \\ was"
+        },
+        {
+          "key": "C",
+          "text": "workers \\ is"
+        },
+        {
+          "key": "D",
+          "text": "workers \\ am"
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Nancy, the secretary __________the company went _____ Moscow.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "of/to+"
+        },
+        {
+          "key": "B",
+          "text": "at/of"
+        },
+        {
+          "key": "C",
+          "text": "for/of"
+        },
+        {
+          "key": "D",
+          "text": "with/of"
+        }
+      ]
+    },
+    {
+      "number": 96,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: This is my sister.___________ name is Laura.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "her+"
+        },
+        {
+          "key": "B",
+          "text": "his"
+        },
+        {
+          "key": "C",
+          "text": "our"
+        },
+        {
+          "key": "D",
+          "text": "my"
+        }
+      ]
+    },
+    {
+      "number": 97,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: _________studies at the University.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "he+"
+        },
+        {
+          "key": "B",
+          "text": "your"
+        },
+        {
+          "key": "C",
+          "text": "they"
+        },
+        {
+          "key": "D",
+          "text": "I"
+        }
+      ]
+    },
+    {
+      "number": 98,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: There are many _______in London.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "museums+"
+        },
+        {
+          "key": "B",
+          "text": "city’s"
+        },
+        {
+          "key": "C",
+          "text": "river"
+        },
+        {
+          "key": "D",
+          "text": "park"
+        }
+      ]
+    },
+    {
+      "number": 99,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: The post man ______not receive letters every day.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "does+"
+        },
+        {
+          "key": "B",
+          "text": "is"
+        },
+        {
+          "key": "C",
+          "text": "do"
+        },
+        {
+          "key": "D",
+          "text": "are"
+        }
+      ]
+    },
+    {
+      "number": 100,
+      "question": "Ба ҷойи тирча калимаи заруриро гузоред: Ted wrote two _____ to his friend, last year",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "letters+"
+        },
+        {
+          "key": "B",
+          "text": "book"
+        },
+        {
+          "key": "C",
+          "text": "paper"
+        },
+        {
+          "key": "D",
+          "text": "note"
+        }
+      ]
+    },
+    {
+      "number": 1,
+      "question": "1. Choose the correct article: ___ office.",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "an+"
+        },
+        {
+          "key": "B",
+          "text": "a+"
+        },
+        {
+          "key": "C",
+          "text": "the"
+        },
+        {
+          "key": "D",
+          "text": "pen"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "question": "2. Correct negative sentences:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is not a desk.+"
+        },
+        {
+          "key": "B",
+          "text": "It isn’t a good pen.+"
+        },
+        {
+          "key": "C",
+          "text": "Not it desk."
+        },
+        {
+          "key": "D",
+          "text": "It no a table."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "question": "3. Translate: «Это — деловое письмо».",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is a business letter.+"
+        },
+        {
+          "key": "B",
+          "text": "It’s a letter.+"
+        },
+        {
+          "key": "C",
+          "text": "It is an offer."
+        },
+        {
+          "key": "D",
+          "text": "It is my desk."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "question": "4. Which are correct questions?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Is it a desk?+"
+        },
+        {
+          "key": "B",
+          "text": "Is it a file?+"
+        },
+        {
+          "key": "C",
+          "text": "It is a file?"
+        },
+        {
+          "key": "D",
+          "text": "Are it a desk?"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "question": "5. Vocabulary: «карандаш» — это…",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "a pencil+"
+        },
+        {
+          "key": "B",
+          "text": "a pen+"
+        },
+        {
+          "key": "C",
+          "text": "a pencil-case"
+        },
+        {
+          "key": "D",
+          "text": "a pencil (правильное написание совпадает)"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "question": "6. Which are correct short answers?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, it is.+"
+        },
+        {
+          "key": "B",
+          "text": "No, it isn’t.+"
+        },
+        {
+          "key": "C",
+          "text": "Yes, it not."
+        },
+        {
+          "key": "D",
+          "text": "It no."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "question": "7. Choose sentences with my:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is my pen.+"
+        },
+        {
+          "key": "B",
+          "text": "It’s my desk.+"
+        },
+        {
+          "key": "C",
+          "text": "It’s a my file."
+        },
+        {
+          "key": "D",
+          "text": "My it is pen."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "question": "8. Which words mean “папка, документы”?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "a file+"
+        },
+        {
+          "key": "B",
+          "text": "a business file+"
+        },
+        {
+          "key": "C",
+          "text": "a desk"
+        },
+        {
+          "key": "D",
+          "text": "a pencil"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "question": "9. Correct translations: «Это — не карандаш».",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is not a pencil.+"
+        },
+        {
+          "key": "B",
+          "text": "It isn’t a pencil.+"
+        },
+        {
+          "key": "C",
+          "text": "It no pencil."
+        },
+        {
+          "key": "D",
+          "text": "Is not it pencil."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "question": "10. Vocabulary check: «предложение (деловое)» — это…",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "an offer+"
+        },
+        {
+          "key": "B",
+          "text": "a business offer+"
+        },
+        {
+          "key": "C",
+          "text": "a letter"
+        },
+        {
+          "key": "D",
+          "text": "a file"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "question": "11. Mr Bell is ___ manager.",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "a company+"
+        },
+        {
+          "key": "B",
+          "text": "the company+"
+        },
+        {
+          "key": "C",
+          "text": "company"
+        },
+        {
+          "key": "D",
+          "text": "an"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "question": "12. Where is the telephone?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is on the desk.+"
+        },
+        {
+          "key": "B",
+          "text": "It is in the office.+"
+        },
+        {
+          "key": "C",
+          "text": "It is London."
+        },
+        {
+          "key": "D",
+          "text": "It is manager."
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "question": "13. Whose offer is it?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is an offer from Ross Export.+"
+        },
+        {
+          "key": "B",
+          "text": "It’s Betsy’s offer.+"
+        },
+        {
+          "key": "C",
+          "text": "It is in my pen."
+        },
+        {
+          "key": "D",
+          "text": "It’s a desk."
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "question": "14. Correct questions with to be:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Is the desk good?+"
+        },
+        {
+          "key": "B",
+          "text": "Is Mr Bell in the office?+"
+        },
+        {
+          "key": "C",
+          "text": "He is in the desk?"
+        },
+        {
+          "key": "D",
+          "text": "The offer is it?"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "question": "15. Vocabulary: «секретарь» — это…",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "a secretary+"
+        },
+        {
+          "key": "B",
+          "text": "a good secretary+"
+        },
+        {
+          "key": "C",
+          "text": "a file"
+        },
+        {
+          "key": "D",
+          "text": "a business"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "question": "16. Translate: «Это — мой компьютер».",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is my computer.+"
+        },
+        {
+          "key": "B",
+          "text": "It’s my computer.+"
+        },
+        {
+          "key": "C",
+          "text": "It is computer my."
+        },
+        {
+          "key": "D",
+          "text": "Computer is my."
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "question": "17. Which are correct sentences?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "The office is not large.+"
+        },
+        {
+          "key": "B",
+          "text": "The desk is good.+"
+        },
+        {
+          "key": "C",
+          "text": "Desk is the large."
+        },
+        {
+          "key": "D",
+          "text": "The is good desk."
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "question": "18. Choose correct words for “шкаф для документов”:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "a file cabinet+"
+        },
+        {
+          "key": "B",
+          "text": "a cabinet+"
+        },
+        {
+          "key": "C",
+          "text": "a letter"
+        },
+        {
+          "key": "D",
+          "text": "a fax"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "question": "19. Translate: «Где телефон?»",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Where is the telephone?+"
+        },
+        {
+          "key": "B",
+          "text": "Where is the phone?+"
+        },
+        {
+          "key": "C",
+          "text": "Where telephone is?"
+        },
+        {
+          "key": "D",
+          "text": "The telephone where?"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "question": "20. Correct special questions:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "What’s it? — It’s a pen.+"
+        },
+        {
+          "key": "B",
+          "text": "Whose file is it?+"
+        },
+        {
+          "key": "C",
+          "text": "What it is?"
+        },
+        {
+          "key": "D",
+          "text": "Where is offer?"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "question": "21. Choose the correct forms of to be:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "I am+"
+        },
+        {
+          "key": "B",
+          "text": "You are+"
+        },
+        {
+          "key": "C",
+          "text": "He am"
+        },
+        {
+          "key": "D",
+          "text": "They is"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "question": "22. Correct plural forms:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "faxes+"
+        },
+        {
+          "key": "B",
+          "text": "children+"
+        },
+        {
+          "key": "C",
+          "text": "mans"
+        },
+        {
+          "key": "D",
+          "text": "company’s"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "question": "23. Which sentences are correct?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "These are contracts.+"
+        },
+        {
+          "key": "B",
+          "text": "Those are letters.+"
+        },
+        {
+          "key": "C",
+          "text": "This are faxes."
+        },
+        {
+          "key": "D",
+          "text": "That pens is good."
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "question": "24. Translate: «Это — фотография семьи».",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "This is a picture of a family.+"
+        },
+        {
+          "key": "B",
+          "text": "It is a picture of the family.+"
+        },
+        {
+          "key": "C",
+          "text": "It picture family."
+        },
+        {
+          "key": "D",
+          "text": "This are picture of family."
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "question": "25. Vocabulary: Which mean “сын”?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "a son+"
+        },
+        {
+          "key": "B",
+          "text": "sons+"
+        },
+        {
+          "key": "C",
+          "text": "a soon"
+        },
+        {
+          "key": "D",
+          "text": "a sun"
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "question": "26. Which are correct questions?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Where are the pencils?+"
+        },
+        {
+          "key": "B",
+          "text": "Whose letters are these?+"
+        },
+        {
+          "key": "C",
+          "text": "Are the contracts is good?"
+        },
+        {
+          "key": "D",
+          "text": "This are whose pens?"
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "question": "27. Translate: «Он — молодой человек».",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "He is a young man.+"
+        },
+        {
+          "key": "B",
+          "text": "He’s young.+"
+        },
+        {
+          "key": "C",
+          "text": "He young is."
+        },
+        {
+          "key": "D",
+          "text": "A young he man."
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "question": "28. Choose correct sentences:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "My wife is a doctor.+"
+        },
+        {
+          "key": "B",
+          "text": "These are my children.+"
+        },
+        {
+          "key": "C",
+          "text": "This my wife is."
+        },
+        {
+          "key": "D",
+          "text": "My children is nice."
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "question": "27. Nationalities:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Russian+"
+        },
+        {
+          "key": "B",
+          "text": "English+"
+        },
+        {
+          "key": "C",
+          "text": "French"
+        },
+        {
+          "key": "D",
+          "text": "American"
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "question": "28. Which greetings are correct?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Good morning!+"
+        },
+        {
+          "key": "B",
+          "text": "How are you?+"
+        },
+        {
+          "key": "C",
+          "text": "You good day?"
+        },
+        {
+          "key": "D",
+          "text": "Hello are you?"
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "question": "29. Possessive case: choose correct forms.",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mr. Bell’s house+"
+        },
+        {
+          "key": "B",
+          "text": "the children’s desks+"
+        },
+        {
+          "key": "C",
+          "text": "Bell house’s"
+        },
+        {
+          "key": "D",
+          "text": "Mr. Bells office"
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "question": "30. Translate: «У нас есть квартира».",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "We have got a flat.+"
+        },
+        {
+          "key": "B",
+          "text": "We’ve got a flat.+"
+        },
+        {
+          "key": "C",
+          "text": "We has flat."
+        },
+        {
+          "key": "D",
+          "text": "Got we a flat."
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "question": "31. Correct alternative questions:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Is your friend an engineer or an economist?+"
+        },
+        {
+          "key": "B",
+          "text": "Is Mr. Bell a manager or a banker?+"
+        },
+        {
+          "key": "C",
+          "text": "Is she a doctor or housewife?"
+        },
+        {
+          "key": "D",
+          "text": "She is doctor or teacher?"
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "question": "32. Vocabulary: Which mean “гостиная”?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "a sitting room+"
+        },
+        {
+          "key": "B",
+          "text": "a living room+"
+        },
+        {
+          "key": "C",
+          "text": "a bathroom"
+        },
+        {
+          "key": "D",
+          "text": "a desk"
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "question": "33. Translate: «Ковёр — коричневый».",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "The carpet is brown.+"
+        },
+        {
+          "key": "B",
+          "text": "It’s a brown carpet.+"
+        },
+        {
+          "key": "C",
+          "text": "Carpet is browns."
+        },
+        {
+          "key": "D",
+          "text": "The carpet brown is."
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "question": "34. Which are correct sentences with have got?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "They have got a new house.+"
+        },
+        {
+          "key": "B",
+          "text": "She has got a large kitchen.+"
+        },
+        {
+          "key": "C",
+          "text": "He have got office."
+        },
+        {
+          "key": "D",
+          "text": "We has got a sofa."
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "question": "35. Vocabulary: Which words are family members?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "a father+"
+        },
+        {
+          "key": "B",
+          "text": "a daughter+"
+        },
+        {
+          "key": "C",
+          "text": "a flat"
+        },
+        {
+          "key": "D",
+          "text": "a letter"
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "question": "36. Correct special questions:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "What color is the sofa?+"
+        },
+        {
+          "key": "B",
+          "text": "How old is your son?+"
+        },
+        {
+          "key": "C",
+          "text": "How name your son?"
+        },
+        {
+          "key": "D",
+          "text": "What age your son?"
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "question": "37. Translate: «Это — их сын».",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "This is their son.+"
+        },
+        {
+          "key": "B",
+          "text": "It’s their son.+"
+        },
+        {
+          "key": "C",
+          "text": "This their sons."
+        },
+        {
+          "key": "D",
+          "text": "They son is."
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "question": "38. Which sentences are correct?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "The house is large and comfortable.+"
+        },
+        {
+          "key": "B",
+          "text": "Their children are at home.+"
+        },
+        {
+          "key": "C",
+          "text": "The house has kitchen large."
+        },
+        {
+          "key": "D",
+          "text": "It is have got a sofa."
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "question": "39. Translate: «Это — семья мистера Блейка».",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "This is Mr. Blake’s family.+"
+        },
+        {
+          "key": "B",
+          "text": "It’s Mr. Blake’s family.+"
+        },
+        {
+          "key": "C",
+          "text": "It family Mr. Blake."
+        },
+        {
+          "key": "D",
+          "text": "This are Blake’s family."
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "question": "40. Vocabulary: Which words are relatives?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "a husband+"
+        },
+        {
+          "key": "B",
+          "text": "a wife+"
+        },
+        {
+          "key": "C",
+          "text": "a flat"
+        },
+        {
+          "key": "D",
+          "text": "a contract"
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "question": "41. Which sentences are correct?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Their son is a student.+"
+        },
+        {
+          "key": "B",
+          "text": "Their daughter is a secretary.+"
+        },
+        {
+          "key": "C",
+          "text": "They daughter are secretary."
+        },
+        {
+          "key": "D",
+          "text": "Their sons is students."
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "question": "42. Translate: «У них есть двое детей».",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "They have got two children.+"
+        },
+        {
+          "key": "B",
+          "text": "They’ve got two children.+"
+        },
+        {
+          "key": "C",
+          "text": "They has two child."
+        },
+        {
+          "key": "D",
+          "text": "They children is two."
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "question": "43. Correct sentences with professions:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "He is an engineer.+"
+        },
+        {
+          "key": "B",
+          "text": "She is a teacher.+"
+        },
+        {
+          "key": "C",
+          "text": "He is business."
+        },
+        {
+          "key": "D",
+          "text": "She doctor."
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "question": "44. Nationalities:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "French+"
+        },
+        {
+          "key": "B",
+          "text": "Italian+"
+        },
+        {
+          "key": "C",
+          "text": "French"
+        },
+        {
+          "key": "D",
+          "text": "Italic"
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "question": "45. Correct short answers:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, she is.+"
+        },
+        {
+          "key": "B",
+          "text": "No, he isn’t.+"
+        },
+        {
+          "key": "C",
+          "text": "Yes, he not."
+        },
+        {
+          "key": "D",
+          "text": "She no is."
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "question": "46. Translate: «Это — фотография его жены».",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "This is a picture of his wife.+"
+        },
+        {
+          "key": "B",
+          "text": "It is his wife’s picture.+"
+        },
+        {
+          "key": "C",
+          "text": "This a wife picture."
+        },
+        {
+          "key": "D",
+          "text": "Wife is picture his."
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "question": "47. Vocabulary: Which are correct?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "a grandmother+"
+        },
+        {
+          "key": "B",
+          "text": "a grandfather+"
+        },
+        {
+          "key": "C",
+          "text": "a flat room"
+        },
+        {
+          "key": "D",
+          "text": "a sintering"
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "question": "48. Which questions are correct?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Who is this man?+"
+        },
+        {
+          "key": "B",
+          "text": "What is her job?+"
+        },
+        {
+          "key": "C",
+          "text": "What job she?"
+        },
+        {
+          "key": "D",
+          "text": "Is she doctor?"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "question": "49. Translate: «Мистер Стэнли — бизнесмен».",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mr. Stanley is a businessman.+"
+        },
+        {
+          "key": "B",
+          "text": "He is a businessman.+"
+        },
+        {
+          "key": "C",
+          "text": "Mr. Stanley businessman."
+        },
+        {
+          "key": "D",
+          "text": "He is business."
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "question": "50. Correct sentences with Present Simple:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "He works in London.+"
+        },
+        {
+          "key": "B",
+          "text": "He has breakfast at 8.+"
+        },
+        {
+          "key": "C",
+          "text": "He work in London."
+        },
+        {
+          "key": "D",
+          "text": "He have breakfast at 8."
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "question": "51. Vocabulary: Which words mean “работать”?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "to work+"
+        },
+        {
+          "key": "B",
+          "text": "works+"
+        },
+        {
+          "key": "C",
+          "text": "worker"
+        },
+        {
+          "key": "D",
+          "text": "workingman"
+        }
+      ]
+    },
+    {
+      "number": 1,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "Were",
+          "right_key": "1",
+          "right_text": "been"
+        },
+        {
+          "left_key": "B",
+          "left_text": "Gave",
+          "right_key": "2",
+          "right_text": "given"
+        },
+        {
+          "left_key": "C",
+          "left_text": "Shine",
+          "right_key": "3",
+          "right_text": "shone"
+        },
+        {
+          "left_key": "D",
+          "left_text": "beat",
+          "right_key": "4",
+          "right_text": "beaten"
+        },
+        {
+          "left_key": "E",
+          "left_text": "went",
+          "right_key": "5",
+          "right_text": "gone"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "shoot",
+          "right_key": "1",
+          "right_text": "shot"
+        },
+        {
+          "left_key": "B",
+          "left_text": "become",
+          "right_key": "2",
+          "right_text": "became"
+        },
+        {
+          "left_key": "C",
+          "left_text": "grew",
+          "right_key": "3",
+          "right_text": "grown"
+        },
+        {
+          "left_key": "D",
+          "left_text": "showed",
+          "right_key": "4",
+          "right_text": "shown"
+        },
+        {
+          "left_key": "E",
+          "left_text": "began",
+          "right_key": "5",
+          "right_text": "begun"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "hang",
+          "right_key": "1",
+          "right_text": "hung"
+        },
+        {
+          "left_key": "B",
+          "left_text": "shrink",
+          "right_key": "2",
+          "right_text": "shrank"
+        },
+        {
+          "left_key": "C",
+          "left_text": "bend",
+          "right_key": "3",
+          "right_text": "bent"
+        },
+        {
+          "left_key": "D",
+          "left_text": "have",
+          "right_key": "4",
+          "right_text": "had"
+        },
+        {
+          "left_key": "E",
+          "left_text": "hear",
+          "right_key": "5",
+          "right_text": "heard"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "sang",
+          "right_key": "1",
+          "right_text": "sung"
+        },
+        {
+          "left_key": "B",
+          "left_text": "bit",
+          "right_key": "2",
+          "right_text": "bitten"
+        },
+        {
+          "left_key": "C",
+          "left_text": "hid",
+          "right_key": "3",
+          "right_text": "hidden"
+        },
+        {
+          "left_key": "D",
+          "left_text": "sank",
+          "right_key": "4",
+          "right_text": "sunk"
+        },
+        {
+          "left_key": "E",
+          "left_text": "blew",
+          "right_key": "5",
+          "right_text": "blown"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "sit",
+          "right_key": "1",
+          "right_text": "sat"
+        },
+        {
+          "left_key": "B",
+          "left_text": "broke",
+          "right_key": "2",
+          "right_text": "broken"
+        },
+        {
+          "left_key": "C",
+          "left_text": "hold",
+          "right_key": "3",
+          "right_text": "held"
+        },
+        {
+          "left_key": "D",
+          "left_text": "bring",
+          "right_key": "4",
+          "right_text": "brought"
+        },
+        {
+          "left_key": "E",
+          "left_text": "hurt",
+          "right_key": "5",
+          "right_text": "hurt"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "broadcast",
+          "right_key": "1",
+          "right_text": "broadcast"
+        },
+        {
+          "left_key": "B",
+          "left_text": "kept",
+          "right_key": "2",
+          "right_text": "kept"
+        },
+        {
+          "left_key": "C",
+          "left_text": "spoke",
+          "right_key": "3",
+          "right_text": "spoken"
+        },
+        {
+          "left_key": "D",
+          "left_text": "build",
+          "right_key": "4",
+          "right_text": "built"
+        },
+        {
+          "left_key": "E",
+          "left_text": "kneel",
+          "right_key": "5",
+          "right_text": "knelt"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "spend",
+          "right_key": "1",
+          "right_text": "spent"
+        },
+        {
+          "left_key": "B",
+          "left_text": "burst",
+          "right_key": "2",
+          "right_text": "burst"
+        },
+        {
+          "left_key": "C",
+          "left_text": "knew",
+          "right_key": "3",
+          "right_text": "known"
+        },
+        {
+          "left_key": "D",
+          "left_text": "spit",
+          "right_key": "4",
+          "right_text": "spat"
+        },
+        {
+          "left_key": "E",
+          "left_text": "buy",
+          "right_key": "5",
+          "right_text": "bought"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "lay",
+          "right_key": "1",
+          "right_text": "laid"
+        },
+        {
+          "left_key": "B",
+          "left_text": "split",
+          "right_key": "2",
+          "right_text": "split"
+        },
+        {
+          "left_key": "C",
+          "left_text": "catch",
+          "right_key": "3",
+          "right_text": "caught"
+        },
+        {
+          "left_key": "D",
+          "left_text": "lead",
+          "right_key": "4",
+          "right_text": "led"
+        },
+        {
+          "left_key": "E",
+          "left_text": "spread",
+          "right_key": "5",
+          "right_text": "spread"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "chose",
+          "right_key": "1",
+          "right_text": "chosen"
+        },
+        {
+          "left_key": "B",
+          "left_text": "leave",
+          "right_key": "2",
+          "right_text": "left"
+        },
+        {
+          "left_key": "C",
+          "left_text": "sprang",
+          "right_key": "3",
+          "right_text": "sprung"
+        },
+        {
+          "left_key": "D",
+          "left_text": "came",
+          "right_key": "4",
+          "right_text": "come"
+        },
+        {
+          "left_key": "E",
+          "left_text": "lend",
+          "right_key": "5",
+          "right_text": "lent"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "stand",
+          "right_key": "1",
+          "right_text": "stood"
+        },
+        {
+          "left_key": "B",
+          "left_text": "cost",
+          "right_key": "2",
+          "right_text": "cost"
+        },
+        {
+          "left_key": "C",
+          "left_text": "let",
+          "right_key": "3",
+          "right_text": "let"
+        },
+        {
+          "left_key": "D",
+          "left_text": "stole",
+          "right_key": "4",
+          "right_text": "stolen"
+        },
+        {
+          "left_key": "E",
+          "left_text": "creep",
+          "right_key": "5",
+          "right_text": "crept"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "lay",
+          "right_key": "1",
+          "right_text": "lain"
+        },
+        {
+          "left_key": "B",
+          "left_text": "stick",
+          "right_key": "2",
+          "right_text": "stuck"
+        },
+        {
+          "left_key": "C",
+          "left_text": "cut",
+          "right_key": "3",
+          "right_text": "cut"
+        },
+        {
+          "left_key": "D",
+          "left_text": "light",
+          "right_key": "4",
+          "right_text": "lit"
+        },
+        {
+          "left_key": "E",
+          "left_text": "sting",
+          "right_key": "5",
+          "right_text": "stung"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "deal",
+          "right_key": "1",
+          "right_text": "dealt"
+        },
+        {
+          "left_key": "B",
+          "left_text": "slide",
+          "right_key": "2",
+          "right_text": "slid"
+        },
+        {
+          "left_key": "C",
+          "left_text": "lose",
+          "right_key": "3",
+          "right_text": "lost"
+        },
+        {
+          "left_key": "D",
+          "left_text": "stank",
+          "right_key": "4",
+          "right_text": "stunk"
+        },
+        {
+          "left_key": "E",
+          "left_text": "dig",
+          "right_key": "5",
+          "right_text": "dug"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "make",
+          "right_key": "1",
+          "right_text": "made"
+        },
+        {
+          "left_key": "B",
+          "left_text": "strike",
+          "right_key": "2",
+          "right_text": "struck"
+        },
+        {
+          "left_key": "C",
+          "left_text": "did",
+          "right_key": "3",
+          "right_text": "done"
+        },
+        {
+          "left_key": "D",
+          "left_text": "mean",
+          "right_key": "4",
+          "right_text": "meant"
+        },
+        {
+          "left_key": "E",
+          "left_text": "swore",
+          "right_key": "5",
+          "right_text": "sworn"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "drew",
+          "right_key": "1",
+          "right_text": "drawn"
+        },
+        {
+          "left_key": "B",
+          "left_text": "meet",
+          "right_key": "2",
+          "right_text": "met"
+        },
+        {
+          "left_key": "C",
+          "left_text": "sweep",
+          "right_key": "3",
+          "right_text": "swept"
+        },
+        {
+          "left_key": "D",
+          "left_text": "drank",
+          "right_key": "4",
+          "right_text": "drunk"
+        },
+        {
+          "left_key": "E",
+          "left_text": "pay",
+          "right_key": "5",
+          "right_text": "paid"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "swam",
+          "right_key": "1",
+          "right_text": "swum"
+        },
+        {
+          "left_key": "B",
+          "left_text": "drove",
+          "right_key": "2",
+          "right_text": "driven"
+        },
+        {
+          "left_key": "C",
+          "left_text": "put",
+          "right_key": "3",
+          "right_text": "put"
+        },
+        {
+          "left_key": "D",
+          "left_text": "swing",
+          "right_key": "4",
+          "right_text": "swung"
+        },
+        {
+          "left_key": "E",
+          "left_text": "ate",
+          "right_key": "5",
+          "right_text": "eaten"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "question": "Choose the correct answer.",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "Does your firm receive much _____ little mail?",
+          "right_key": "1",
+          "right_text": "or"
+        },
+        {
+          "left_key": "B",
+          "left_text": "We sell many ______ to different companies.",
+          "right_key": "2",
+          "right_text": "goods"
+        },
+        {
+          "left_key": "C",
+          "left_text": "I work at the Ministry _____ Foreign Economic Relations.",
+          "right_key": "3",
+          "right_text": "for"
+        },
+        {
+          "left_key": "D",
+          "left_text": "Where ______ you work? I work at the Tajik Trade Delegation.",
+          "right_key": "4",
+          "right_text": "do"
+        },
+        {
+          "left_key": "E",
+          "left_text": "Every morning Mr. Blake _______ coffee.",
+          "right_key": "5",
+          "right_text": "drinks"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "Took",
+          "right_key": "1",
+          "right_text": "taken"
+        },
+        {
+          "left_key": "B",
+          "left_text": "fell",
+          "right_key": "2",
+          "right_text": "fallen"
+        },
+        {
+          "left_key": "C",
+          "left_text": "rode",
+          "right_key": "3",
+          "right_text": "ridden"
+        },
+        {
+          "left_key": "D",
+          "left_text": "teach",
+          "right_key": "4",
+          "right_text": "taught"
+        },
+        {
+          "left_key": "E",
+          "left_text": "feed",
+          "right_key": "5",
+          "right_text": "fed"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "rang",
+          "right_key": "1",
+          "right_text": "rung"
+        },
+        {
+          "left_key": "B",
+          "left_text": "tore",
+          "right_key": "2",
+          "right_text": "torn"
+        },
+        {
+          "left_key": "C",
+          "left_text": "feel",
+          "right_key": "3",
+          "right_text": "felt"
+        },
+        {
+          "left_key": "D",
+          "left_text": "rose",
+          "right_key": "4",
+          "right_text": "risen"
+        },
+        {
+          "left_key": "E",
+          "left_text": "tell",
+          "right_key": "5",
+          "right_text": "told"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "fought",
+          "right_key": "1",
+          "right_text": "fought"
+        },
+        {
+          "left_key": "B",
+          "left_text": "ran",
+          "right_key": "2",
+          "right_text": "run"
+        },
+        {
+          "left_key": "C",
+          "left_text": "think",
+          "right_key": "3",
+          "right_text": "thought"
+        },
+        {
+          "left_key": "D",
+          "left_text": "found",
+          "right_key": "4",
+          "right_text": "found"
+        },
+        {
+          "left_key": "E",
+          "left_text": "say",
+          "right_key": "5",
+          "right_text": "said"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "threw",
+          "right_key": "1",
+          "right_text": "thrown"
+        },
+        {
+          "left_key": "B",
+          "left_text": "flee",
+          "right_key": "2",
+          "right_text": "fled"
+        },
+        {
+          "left_key": "C",
+          "left_text": "saw",
+          "right_key": "3",
+          "right_text": "seen"
+        },
+        {
+          "left_key": "D",
+          "left_text": "understand",
+          "right_key": "4",
+          "right_text": "understood"
+        },
+        {
+          "left_key": "E",
+          "left_text": "flew",
+          "right_key": "5",
+          "right_text": "flown"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "seek",
+          "right_key": "1",
+          "right_text": "sought"
+        },
+        {
+          "left_key": "B",
+          "left_text": "woke",
+          "right_key": "2",
+          "right_text": "woken"
+        },
+        {
+          "left_key": "C",
+          "left_text": "forbade",
+          "right_key": "3",
+          "right_text": "forbidden"
+        },
+        {
+          "left_key": "D",
+          "left_text": "sell",
+          "right_key": "4",
+          "right_text": "sold"
+        },
+        {
+          "left_key": "E",
+          "left_text": "wear",
+          "right_key": "5",
+          "right_text": "wore"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "forgot",
+          "right_key": "1",
+          "right_text": "forgotten"
+        },
+        {
+          "left_key": "B",
+          "left_text": "send",
+          "right_key": "2",
+          "right_text": "sent"
+        },
+        {
+          "left_key": "C",
+          "left_text": "weep",
+          "right_key": "3",
+          "right_text": "wept"
+        },
+        {
+          "left_key": "D",
+          "left_text": "forgave",
+          "right_key": "4",
+          "right_text": "forgiven"
+        },
+        {
+          "left_key": "E",
+          "left_text": "set",
+          "right_key": "5",
+          "right_text": "set"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "win",
+          "right_key": "1",
+          "right_text": "won"
+        },
+        {
+          "left_key": "B",
+          "left_text": "froze",
+          "right_key": "2",
+          "right_text": "frozen"
+        },
+        {
+          "left_key": "C",
+          "left_text": "sewn",
+          "right_key": "3",
+          "right_text": "sewed"
+        },
+        {
+          "left_key": "D",
+          "left_text": "wrote",
+          "right_key": "4",
+          "right_text": "written"
+        },
+        {
+          "left_key": "E",
+          "left_text": "got",
+          "right_key": "5",
+          "right_text": "gotten"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "arose",
+          "right_key": "1",
+          "right_text": "arisen"
+        },
+        {
+          "left_key": "B",
+          "left_text": "awoke",
+          "right_key": "2",
+          "right_text": "awoken"
+        },
+        {
+          "left_key": "C",
+          "left_text": "shook",
+          "right_key": "3",
+          "right_text": "shaken"
+        },
+        {
+          "left_key": "D",
+          "left_text": "drew",
+          "right_key": "4",
+          "right_text": "drawn"
+        },
+        {
+          "left_key": "E",
+          "left_text": "meet",
+          "right_key": "5",
+          "right_text": "met"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "like",
+          "right_key": "1",
+          "right_text": "dislike"
+        },
+        {
+          "left_key": "B",
+          "left_text": "join",
+          "right_key": "2",
+          "right_text": "disjoin"
+        },
+        {
+          "left_key": "C",
+          "left_text": "known",
+          "right_key": "3",
+          "right_text": "unknown"
+        },
+        {
+          "left_key": "D",
+          "left_text": "cover",
+          "right_key": "4",
+          "right_text": "uncover"
+        },
+        {
+          "left_key": "E",
+          "left_text": "go",
+          "right_key": "5",
+          "right_text": "shopping"
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "play",
+          "right_key": "1",
+          "right_text": "the piano"
+        },
+        {
+          "left_key": "B",
+          "left_text": "draw",
+          "right_key": "2",
+          "right_text": "picture"
+        },
+        {
+          "left_key": "C",
+          "left_text": "eat",
+          "right_key": "3",
+          "right_text": "cake"
+        },
+        {
+          "left_key": "D",
+          "left_text": "send",
+          "right_key": "4",
+          "right_text": "sent"
+        },
+        {
+          "left_key": "E",
+          "left_text": "drive",
+          "right_key": "5",
+          "right_text": "drove"
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "win",
+          "right_key": "1",
+          "right_text": "won"
+        },
+        {
+          "left_key": "B",
+          "left_text": "speak",
+          "right_key": "2",
+          "right_text": "spoke"
+        },
+        {
+          "left_key": "C",
+          "left_text": "send",
+          "right_key": "3",
+          "right_text": "letter"
+        },
+        {
+          "left_key": "D",
+          "left_text": "drive",
+          "right_key": "4",
+          "right_text": "car"
+        },
+        {
+          "left_key": "E",
+          "left_text": "win",
+          "right_key": "5",
+          "right_text": "prize"
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "speak",
+          "right_key": "1",
+          "right_text": "fast"
+        },
+        {
+          "left_key": "B",
+          "left_text": "to watch",
+          "right_key": "2",
+          "right_text": "TV"
+        },
+        {
+          "left_key": "C",
+          "left_text": "go to",
+          "right_key": "3",
+          "right_text": "bed"
+        },
+        {
+          "left_key": "D",
+          "left_text": "to cook",
+          "right_key": "4",
+          "right_text": "meals"
+        },
+        {
+          "left_key": "E",
+          "left_text": "to do",
+          "right_key": "5",
+          "right_text": "homework"
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "watch",
+          "right_key": "1",
+          "right_text": "watched"
+        },
+        {
+          "left_key": "B",
+          "left_text": "move",
+          "right_key": "2",
+          "right_text": "moved"
+        },
+        {
+          "left_key": "C",
+          "left_text": "start",
+          "right_key": "3",
+          "right_text": "started"
+        },
+        {
+          "left_key": "D",
+          "left_text": "close",
+          "right_key": "4",
+          "right_text": "closed"
+        },
+        {
+          "left_key": "E",
+          "left_text": "English",
+          "right_key": "5",
+          "right_text": "language"
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "high",
+          "right_key": "1",
+          "right_text": "building"
+        },
+        {
+          "left_key": "B",
+          "left_text": "How",
+          "right_key": "2",
+          "right_text": "long"
+        },
+        {
+          "left_key": "C",
+          "left_text": "personal",
+          "right_key": "3",
+          "right_text": "computer"
+        },
+        {
+          "left_key": "D",
+          "left_text": "company",
+          "right_key": "4",
+          "right_text": "manager"
+        },
+        {
+          "left_key": "E",
+          "left_text": "offer",
+          "right_key": "5",
+          "right_text": "from GML"
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "large",
+          "right_key": "1",
+          "right_text": "computer"
+        },
+        {
+          "left_key": "B",
+          "left_text": "football",
+          "right_key": "2",
+          "right_text": "player"
+        },
+        {
+          "left_key": "C",
+          "left_text": "interesting",
+          "right_key": "3",
+          "right_text": "difficult"
+        },
+        {
+          "left_key": "D",
+          "left_text": "sunny",
+          "right_key": "4",
+          "right_text": "boring"
+        },
+        {
+          "left_key": "E",
+          "left_text": "cold",
+          "right_key": "5",
+          "right_text": "hot"
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "translate",
+          "right_key": "1",
+          "right_text": "translated"
+        },
+        {
+          "left_key": "B",
+          "left_text": "move",
+          "right_key": "2",
+          "right_text": "moved"
+        },
+        {
+          "left_key": "C",
+          "left_text": "start",
+          "right_key": "3",
+          "right_text": "started"
+        },
+        {
+          "left_key": "D",
+          "left_text": "open",
+          "right_key": "4",
+          "right_text": "opened"
+        },
+        {
+          "left_key": "E",
+          "left_text": "Where",
+          "right_key": "5",
+          "right_text": "are you"
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "When",
+          "right_key": "1",
+          "right_text": "did you come"
+        },
+        {
+          "left_key": "B",
+          "left_text": "How much",
+          "right_key": "2",
+          "right_text": "does it cost"
+        },
+        {
+          "left_key": "C",
+          "left_text": "How",
+          "right_key": "3",
+          "right_text": "old"
+        },
+        {
+          "left_key": "D",
+          "left_text": "wash",
+          "right_key": "4",
+          "right_text": "your hands"
+        },
+        {
+          "left_key": "E",
+          "left_text": "do you do your",
+          "right_key": "5",
+          "right_text": "homework"
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "to have",
+          "right_key": "1",
+          "right_text": "a contract"
+        },
+        {
+          "left_key": "B",
+          "left_text": "to make",
+          "right_key": "2",
+          "right_text": "talks"
+        },
+        {
+          "left_key": "C",
+          "left_text": "it is half past five",
+          "right_key": "3",
+          "right_text": "5:30"
+        },
+        {
+          "left_key": "D",
+          "left_text": "it is five o’clock",
+          "right_key": "4",
+          "right_text": "5:00"
+        },
+        {
+          "left_key": "E",
+          "left_text": "it is a quarter past five",
+          "right_key": "5",
+          "right_text": "5:15"
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "it is a quarter to six",
+          "right_key": "1",
+          "right_text": "5:45"
+        },
+        {
+          "left_key": "B",
+          "left_text": "political",
+          "right_key": "2",
+          "right_text": "сиёси"
+        },
+        {
+          "left_key": "C",
+          "left_text": "price",
+          "right_key": "3",
+          "right_text": "шартхо"
+        },
+        {
+          "left_key": "D",
+          "left_text": "goods",
+          "right_key": "4",
+          "right_text": "молхо"
+        },
+        {
+          "left_key": "E",
+          "left_text": "terms",
+          "right_key": "5",
+          "right_text": "футболбоз"
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "to want",
+          "right_key": "1",
+          "right_text": "хостан"
+        },
+        {
+          "left_key": "B",
+          "left_text": "tea",
+          "right_key": "2",
+          "right_text": "чой"
+        },
+        {
+          "left_key": "C",
+          "left_text": "coffee",
+          "right_key": "3",
+          "right_text": "кахва"
+        },
+        {
+          "left_key": "D",
+          "left_text": "to drink",
+          "right_key": "4",
+          "right_text": "нушидан"
+        },
+        {
+          "left_key": "E",
+          "left_text": "to discuss",
+          "right_key": "5",
+          "right_text": "мухокима кардан"
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "difficult",
+          "right_key": "1",
+          "right_text": "мушкил"
+        },
+        {
+          "left_key": "B",
+          "left_text": "to help",
+          "right_key": "2",
+          "right_text": "ёри расонидан"
+        },
+        {
+          "left_key": "C",
+          "left_text": "to be tired",
+          "right_key": "3",
+          "right_text": "хаста шудан"
+        },
+        {
+          "left_key": "D",
+          "left_text": "a businessmen",
+          "right_key": "4",
+          "right_text": "савдогар, точир"
+        },
+        {
+          "left_key": "E",
+          "left_text": "каталог (фехраст)",
+          "right_key": "5",
+          "right_text": "адабиёт"
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "a cinema",
+          "right_key": "1",
+          "right_text": "синамо, кинотеатр"
+        },
+        {
+          "left_key": "B",
+          "left_text": "a film",
+          "right_key": "2",
+          "right_text": "филм"
+        },
+        {
+          "left_key": "C",
+          "left_text": "especially",
+          "right_key": "3",
+          "right_text": "махсус"
+        },
+        {
+          "left_key": "D",
+          "left_text": "yesterday",
+          "right_key": "4",
+          "right_text": "дируз"
+        },
+        {
+          "left_key": "E",
+          "left_text": "autumn",
+          "right_key": "5",
+          "right_text": "тирамох"
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "spring",
+          "right_key": "1",
+          "right_text": "бахор"
+        },
+        {
+          "left_key": "B",
+          "left_text": "winter",
+          "right_key": "2",
+          "right_text": "зимистон"
+        },
+        {
+          "left_key": "C",
+          "left_text": "summer",
+          "right_key": "3",
+          "right_text": "тобистон"
+        },
+        {
+          "left_key": "D",
+          "left_text": "easy",
+          "right_key": "4",
+          "right_text": "осон, сабук"
+        },
+        {
+          "left_key": "E",
+          "left_text": "an idea",
+          "right_key": "5",
+          "right_text": "акида"
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "to tell",
+          "right_key": "1",
+          "right_text": "накл кардан"
+        },
+        {
+          "left_key": "B",
+          "left_text": "a river",
+          "right_key": "2",
+          "right_text": "дарё"
+        },
+        {
+          "left_key": "C",
+          "left_text": "a holiday",
+          "right_key": "3",
+          "right_text": "рухсати"
+        },
+        {
+          "left_key": "D",
+          "left_text": "a thing",
+          "right_key": "4",
+          "right_text": "ашё"
+        },
+        {
+          "left_key": "E",
+          "left_text": "to enjoy",
+          "right_key": "5",
+          "right_text": "халоват бурдан"
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "resort",
+          "right_key": "1",
+          "right_text": "осоишгох"
+        },
+        {
+          "left_key": "B",
+          "left_text": "television",
+          "right_key": "2",
+          "right_text": "оинаи нилгун"
+        },
+        {
+          "left_key": "C",
+          "left_text": "a program",
+          "right_key": "3",
+          "right_text": "барнома"
+        },
+        {
+          "left_key": "D",
+          "left_text": "a comedy",
+          "right_key": "4",
+          "right_text": "мазхака"
+        },
+        {
+          "left_key": "E",
+          "left_text": "a documentary",
+          "right_key": "5",
+          "right_text": "хуччати"
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "book",
+          "right_key": "1",
+          "right_text": "store"
+        },
+        {
+          "left_key": "B",
+          "left_text": "motor",
+          "right_key": "2",
+          "right_text": "bike"
+        },
+        {
+          "left_key": "C",
+          "left_text": "sun",
+          "right_key": "3",
+          "right_text": "lights"
+        },
+        {
+          "left_key": "D",
+          "left_text": "traffic",
+          "right_key": "4",
+          "right_text": "glasses"
+        },
+        {
+          "left_key": "E",
+          "left_text": "a bookshelf",
+          "right_key": "5",
+          "right_text": "рафи китоб"
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "a magazine",
+          "right_key": "1",
+          "right_text": "мачалла"
+        },
+        {
+          "left_key": "B",
+          "left_text": "music",
+          "right_key": "2",
+          "right_text": "мусики"
+        },
+        {
+          "left_key": "C",
+          "left_text": "quiet",
+          "right_key": "3",
+          "right_text": "ором"
+        },
+        {
+          "left_key": "D",
+          "left_text": "hand",
+          "right_key": "4",
+          "right_text": "bag"
+        },
+        {
+          "left_key": "E",
+          "left_text": "football",
+          "right_key": "5",
+          "right_text": "stadium"
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "week",
+          "right_key": "1",
+          "right_text": "end"
+        },
+        {
+          "left_key": "B",
+          "left_text": "bus",
+          "right_key": "2",
+          "right_text": "stop"
+        },
+        {
+          "left_key": "C",
+          "left_text": "to live",
+          "right_key": "3",
+          "right_text": "зиндаги кардан"
+        },
+        {
+          "left_key": "D",
+          "left_text": "to like",
+          "right_key": "4",
+          "right_text": "маъкул шудан"
+        },
+        {
+          "left_key": "E",
+          "left_text": "own",
+          "right_key": "5",
+          "right_text": "худи, шахси"
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "floor",
+          "right_key": "1",
+          "right_text": "ошёна"
+        },
+        {
+          "left_key": "B",
+          "left_text": "a garden",
+          "right_key": "2",
+          "right_text": "бог"
+        },
+        {
+          "left_key": "C",
+          "left_text": "a study",
+          "right_key": "3",
+          "right_text": "утоки кори"
+        },
+        {
+          "left_key": "D",
+          "left_text": "to invite",
+          "right_key": "4",
+          "right_text": "даъват намудан"
+        },
+        {
+          "left_key": "E",
+          "left_text": "to spend",
+          "right_key": "5",
+          "right_text": "гузаронидан"
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "watch",
+          "right_key": "1",
+          "right_text": "TV"
+        },
+        {
+          "left_key": "B",
+          "left_text": "listen to",
+          "right_key": "2",
+          "right_text": "music"
+        },
+        {
+          "left_key": "C",
+          "left_text": "get up",
+          "right_key": "3",
+          "right_text": "late"
+        },
+        {
+          "left_key": "D",
+          "left_text": "cook",
+          "right_key": "4",
+          "right_text": "dinner"
+        },
+        {
+          "left_key": "E",
+          "left_text": "translate",
+          "right_key": "5",
+          "right_text": "translated"
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "question": "Match the Past Simple (V2)  and  Past Participle (V3) of verbs:",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "move",
+          "right_key": "1",
+          "right_text": "moved"
+        },
+        {
+          "left_key": "B",
+          "left_text": "start",
+          "right_key": "2",
+          "right_text": "started"
+        },
+        {
+          "left_key": "C",
+          "left_text": "open",
+          "right_key": "3",
+          "right_text": "opened"
+        },
+        {
+          "left_key": "D",
+          "left_text": "Where",
+          "right_key": "4",
+          "right_text": "are you"
+        },
+        {
+          "left_key": "E",
+          "left_text": "football",
+          "right_key": "5",
+          "right_text": "stadium"
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "question": "Choose the correct answer.",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "Where do you work? I _________ at the Tajik Trade Delegation.",
+          "right_key": "1",
+          "right_text": "work"
+        },
+        {
+          "left_key": "B",
+          "left_text": "Does your friend know foreign language? Yes, he _______ two languages, English and Spanish.",
+          "right_key": "2",
+          "right_text": "knows"
+        },
+        {
+          "left_key": "C",
+          "left_text": "How _________ engineers work for your company?",
+          "right_key": "3",
+          "right_text": "many"
+        },
+        {
+          "left_key": "D",
+          "left_text": "It is a ________ to stay at home in the evenings.",
+          "right_key": "4",
+          "right_text": "pleasure"
+        },
+        {
+          "left_key": "E",
+          "left_text": "It is ___________ for me to write many letters in English.",
+          "right_key": "5",
+          "right_text": "difficult"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "question": "Choose the correct antonym.",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "Get  on",
+          "right_key": "1",
+          "right_text": "get off"
+        },
+        {
+          "left_key": "B",
+          "left_text": "Bad",
+          "right_key": "2",
+          "right_text": "good"
+        },
+        {
+          "left_key": "C",
+          "left_text": "Short",
+          "right_key": "3",
+          "right_text": "long"
+        },
+        {
+          "left_key": "D",
+          "left_text": "Love",
+          "right_key": "4",
+          "right_text": "hate"
+        },
+        {
+          "left_key": "E",
+          "left_text": "Day",
+          "right_key": "5",
+          "right_text": "night"
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "question": "Complete the sentences",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "Mr. Bell’s company often does much",
+          "right_key": "1",
+          "right_text": "business with foreign companies"
+        },
+        {
+          "left_key": "B",
+          "left_text": "Please translate this letter",
+          "right_key": "2",
+          "right_text": "from Russian into English."
+        },
+        {
+          "left_key": "C",
+          "left_text": "What goods of Blake and Company",
+          "right_key": "3",
+          "right_text": "are you interested in?"
+        },
+        {
+          "left_key": "D",
+          "left_text": "The machines of  Bell and Company",
+          "right_key": "4",
+          "right_text": "are of high quality"
+        },
+        {
+          "left_key": "E",
+          "left_text": "In a few minutes Voronin",
+          "right_key": "5",
+          "right_text": "comes downstairs to meet Mr. Blake"
+        }
+      ]
+    }
+  ]
+}
