@@ -11,7 +11,7 @@
       "id": "2",
       "name": "Англиси ",
       "teacher" : "Давлатов А",
-      "url": "https://github.com/damirshoev79-cpu/test_for/tests/testi_imtihon_kursi_4.json"
+      "url": "https://damirshoev79-cpu.github.io/test_for/tests/testi_imtihon_kursi_4.json"
     },
     {
       "id": "3",
@@ -23,19 +23,19 @@
       "id": "4",
       "name": "Моделсози",
       "teacher" : "Солиев О.К",
-      "url": "https://github.com/damirshoev79-cpu/test_for/tests/t_va_mri.json"
+      "url": "https://damirshoev79-cpu.github.io/test_for/tests/t_va_mri.json"
     },
     {
       "id": "5",
       "name": "С++,С#",
       "teacher" : "Кадамшоев Н.У",
-      "url": "https://github.com/damirshoev79-cpu/test_for/tests/c_sharp_142.json"
+      "url": "https://damirshoev79-cpu.github.io/test_for/tests/c_sharp_142.json"
     },
     {
       "id": "6",
       "name": "Архитектура",
       "teacher" : "Гадоев.Н",
-      "url": "https://github.com/damirshoev79-cpu/test_for/tests/arkhitekturai_nih_140.json"
+      "url": "https://damirshoev79-cpu.github.io/test_for/tests/arkhitekturai_nih_140.json"
     },
   ],
 }
