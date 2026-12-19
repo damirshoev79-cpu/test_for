@@ -4,7 +4,7 @@
     {
       "id": "1",
       "name": "Тахлили Иктисоди",
-      "teacher" : "",
+      "teacher" : "Годоёни Ш",
       "url": "https://damirshoev79-cpu.github.io/test_for/tests/tahlili_iqtisodid.json"
     },
     {
@@ -16,7 +16,7 @@
     {
       "id": "3",
       "name": "Практика",
-      "teacher" : "",
+      "teacher" : "Олимчонзода Уктам",
       "url": "https://damirshoev79-cpu.github.io/test_for/tests/behatarii_shabakaho.json"
     },
     {
@@ -35,7 +35,7 @@
       "id": "6",
       "name": "Архитектура",
       "teacher" : "Гадоев.Н",
-      "url": "https://damirshoev79-cpu.github.io/test_for/tests/behatarii_shabakaho.json"
+      "url": "https://github.com/damirshoev79-cpu/test_for/blob/9adceb254f08a01f43ddf712ddb2f3761d5b9387/tests/arkhitekturai_nih_140.json"
     },
   ],
 }
