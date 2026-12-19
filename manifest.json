@@ -1,2 +1,11 @@
-
-a + b
+{
+  "version": 1,
+  "tests": [
+    {
+      "id": "13",
+      "name": "Тахлили Иктисоди",
+      "teacher" : "",
+      "url": "https://damirshoev79-cpu.github.io/test_for/tests/tahlili_iqtisodi.json"
+    },
+  ],
+}
