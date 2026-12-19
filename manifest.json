@@ -5,13 +5,13 @@
       "id": "1",
       "name": "Тахлили Иктисоди",
       "teacher" : "Годоёни Ш",
-      "url": "https://damirshoev79-cpu.github.io/test_for/tests/tahlili_iqtisodid.json"
+      "url": "https://damirshoev79-cpu.github.io/test_for/tests/tahlili_iqtisodi.json"
     },
     {
       "id": "2",
       "name": "Англиси ",
       "teacher" : "Давлатов А",
-      "url": "https://github.com/damirshoev79-cpu/test_for/blob/a30ef6c866f8b6a2a2ee562363e4be226d8089b4/tests/testi_imtihon_kursi_4.json"
+      "url": "https://github.com/damirshoev79-cpu/test_for/tests/testi_imtihon_kursi_4.json"
     },
     {
       "id": "3",
@@ -23,19 +23,19 @@
       "id": "4",
       "name": "Моделсози",
       "teacher" : "Солиев О.К",
-      "url": "https://github.com/damirshoev79-cpu/test_for/blob/bd1a68b11cef9fa3c6ab6a9b9a7ebab38a7b08d3/tests/t_va_mri.json"
+      "url": "https://github.com/damirshoev79-cpu/test_for/tests/t_va_mri.json"
     },
     {
       "id": "5",
       "name": "С++,С#",
       "teacher" : "Кадамшоев Н.У",
-      "url": "https://github.com/damirshoev79-cpu/test_for/blob/693d7035908c9deed063b65ee6e2727429a16538/tests/c_sharp_142.json"
+      "url": "https://github.com/damirshoev79-cpu/test_for/tests/c_sharp_142.json"
     },
     {
       "id": "6",
       "name": "Архитектура",
       "teacher" : "Гадоев.Н",
-      "url": "https://github.com/damirshoev79-cpu/test_for/blob/9adceb254f08a01f43ddf712ddb2f3761d5b9387/tests/arkhitekturai_nih_140.json"
+      "url": "https://github.com/damirshoev79-cpu/test_for/tests/arkhitekturai_nih_140.json"
     },
   ],
 }
