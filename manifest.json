@@ -23,12 +23,19 @@
       "id": "4",
       "name": "Моделсози",
       "teacher" : "Солиев О.К",
-      "url": "{
+      "url": "https://github.com/damirshoev79-cpu/test_for/blob/bd1a68b11cef9fa3c6ab6a9b9a7ebab38a7b08d3/tests/t_va_mri.json"
+    },
+    {
       "id": "3",
       "name": "Практика",
       "teacher" : "",
-      "url": "https://github.com/damirshoev79-cpu/test_for/blob/bd1a68b11cef9fa3c6ab6a9b9a7ebab38a7b08d3/tests/t_va_mri.json"
+      "url": "https://damirshoev79-cpu.github.io/test_for/tests/behatarii_shabakaho.json"
     },
-    
+    {
+      "id": "3",
+      "name": "Практика",
+      "teacher" : "",
+      "url": "https://damirshoev79-cpu.github.io/test_for/tests/behatarii_shabakaho.json"
+    },
   ],
 }
