@@ -1,0 +1,3438 @@
+{
+  "teacher": null,
+  "test_name": "C# (C Sharp)",
+  "total_questions": 142,
+  "single_choice_count": 110,
+  "multiple_choice_count": 23,
+  "matching_count": 9,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Аввалин версияи забони С# кадом сол пайдо шудааст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "соли 2003"
+        },
+        {
+          "key": "B",
+          "text": "соли 2002+"
+        },
+        {
+          "key": "C",
+          "text": "соли 2010"
+        },
+        {
+          "key": "D",
+          "text": "соли 2012"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "question": "Дар натиҷаи иҷрои матни барномаи зерин, яъне Console.writeLine(\"Text\" + \" test\");дар консол чӣ натиҷа дода мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "\" test\""
+        },
+        {
+          "key": "B",
+          "text": "\"Text test\"+"
+        },
+        {
+          "key": "C",
+          "text": "String.Empty"
+        },
+        {
+          "key": "D",
+          "text": "Ҳамаи саволҳо дурустанд"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "question": "Синтаксиси забони С# ба кадом забони барномасозӣ наздик аст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pascal"
+        },
+        {
+          "key": "B",
+          "text": "С+"
+        },
+        {
+          "key": "C",
+          "text": "CSS"
+        },
+        {
+          "key": "D",
+          "text": "Python"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "question": "Ҳангом инҷрои ин матни барнома дар эк консол чӣ хориҷ мешавад? public static void Main(string[] args) { { int digit = 5; } Console.WriteLine(digit); }",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "0"
+        },
+        {
+          "key": "B",
+          "text": "5+"
+        },
+        {
+          "key": "C",
+          "text": "нул"
+        },
+        {
+          "key": "D",
+          "text": "\"\""
+        },
+        {
+          "key": "E",
+          "text": "хатогӣ рӯй медиҳад"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "question": "Забони барномасозии С# чӣ гуна забон аст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "забони декларативӣ"
+        },
+        {
+          "key": "B",
+          "text": "забони ба объект нигаронидашуда+"
+        },
+        {
+          "key": "C",
+          "text": "забони императивӣ"
+        },
+        {
+          "key": "D",
+          "text": "ҳамаи саволҳо дурустанд"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "question": "Оё навъи String қимати ададӣ ё навъи истинодӣ аст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "қимати ададӣ"
+        },
+        {
+          "key": "B",
+          "text": "навъи истинодӣ+"
+        },
+        {
+          "key": "C",
+          "text": "навъи ишоравӣ"
+        },
+        {
+          "key": "D",
+          "text": "ҳамаи саволҳо дурустанд"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "question": "Аз намудҳои зерин оператори мантиқиро интихоб кунед?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "}}"
+        },
+        {
+          "key": "B",
+          "text": "!+"
+        },
+        {
+          "key": "C",
+          "text": "?"
+        },
+        {
+          "key": "D",
+          "text": "<="
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "question": "Дар консол баъди иҷрои ин барномаи кадом натиҷа пайдо мешавад? byte firstValue = 200; byte secondValue = 100; Console.WriteLine(firstValue + secondValue);",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "44"
+        },
+        {
+          "key": "B",
+          "text": "300+"
+        },
+        {
+          "key": "C",
+          "text": "хатогӣ рух медиҳад"
+        },
+        {
+          "key": "D",
+          "text": "-45"
+        },
+        {
+          "key": "E",
+          "text": "-44"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "question": ".NET Framework барои чӣ пешбинӣ шудааст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "таъмини барқарорсозии элементҳо"
+        },
+        {
+          "key": "B",
+          "text": "платформаи пурқувват барои эҷоди барномаҳо+"
+        },
+        {
+          "key": "C",
+          "text": "тахту ҳамвор кардани барнома"
+        },
+        {
+          "key": "D",
+          "text": "ҳамаи савоҳо дурустанд"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "question": "Технологияи АDO.NET барои чӣ пешбинӣ шудааст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "барои кор бо рамз"
+        },
+        {
+          "key": "B",
+          "text": "барои кор бо пойгоҳи додаҳо+"
+        },
+        {
+          "key": "C",
+          "text": "иҷрои фармонҳо гуногун"
+        },
+        {
+          "key": "D",
+          "text": "кушодани матни барнома"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "question": "Усули Main чӣ гуна усул аст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "усули Main доимӣ аст ва void қиматро бармегардонад."
+        },
+        {
+          "key": "B",
+          "text": "усули статикӣ аст+"
+        },
+        {
+          "key": "C",
+          "text": "усули void қиматро бармегардонад."
+        },
+        {
+          "key": "D",
+          "text": "ҳамаи саволҳо дурустанд"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "question": "Усули void чӣ гуна усул аст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "усули Main доимӣ аст ."
+        },
+        {
+          "key": "B",
+          "text": "усулест, ки ҳеҷ гоҳ қиматеро барнамегардонад+"
+        },
+        {
+          "key": "C",
+          "text": "усули void қиматро бармегардонад."
+        },
+        {
+          "key": "D",
+          "text": "ҳамаи саволҳо дурустанд"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "question": "Параметрҳои усул дар куҷо навишта мешаванд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "« »"
+        },
+        {
+          "key": "B",
+          "text": "( )+"
+        },
+        {
+          "key": "C",
+          "text": "{}"
+        },
+        {
+          "key": "D",
+          "text": "[]"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "question": "Дар раванди навишти барномаи мазкур, яъне Console.WriteLine(11/2);дар консол чӣ натиҷа дода мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "6"
+        },
+        {
+          "key": "B",
+          "text": "5+"
+        },
+        {
+          "key": "C",
+          "text": "5.5"
+        },
+        {
+          "key": "D",
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "question": "Иҷроиши барнома дар С# ба воситаи кадом клавишҳои функсионалӣ амалӣ карда мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "F10"
+        },
+        {
+          "key": "B",
+          "text": "F5+"
+        },
+        {
+          "key": "C",
+          "text": "F6"
+        },
+        {
+          "key": "D",
+          "text": "F2"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "question": "Намуди Bool кадом намуди қиматро нигоҳ медорад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "қимати бутун ё нодуруст"
+        },
+        {
+          "key": "B",
+          "text": "қимати ҳақиқӣ ё нодуруст+"
+        },
+        {
+          "key": "C",
+          "text": "қимати ҳақиқӣ ё дуруст"
+        },
+        {
+          "key": "D",
+          "text": "қимати нодуруст"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "question": "Номи тағйирёбанда на бештар аз чанд аломат бошад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "214"
+        },
+        {
+          "key": "B",
+          "text": "255+"
+        },
+        {
+          "key": "C",
+          "text": "234"
+        },
+        {
+          "key": "D",
+          "text": "253"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "question": "Порчаи матни барнои дар экран чӣ натиҷа медиҳад. int number = 2; Console.WriteLine(++number - number-- * ++number);",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "-1"
+        },
+        {
+          "key": "B",
+          "text": "-6+"
+        },
+        {
+          "key": "C",
+          "text": "0"
+        },
+        {
+          "key": "D",
+          "text": "хатоги рух медихад"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "question": "Амали математикии z=x%y чӣ маъно дорад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "амалиёти ҷамъ кардани ду адад"
+        },
+        {
+          "key": "B",
+          "text": "гирифтани бақия аз тақсим+"
+        },
+        {
+          "key": "C",
+          "text": "амали тарҳ кардани ду адад"
+        },
+        {
+          "key": "D",
+          "text": "амали тақсими ду адад"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "question": "Кадоме аз ин ҷавобҳо ба оператори мантиқӣ дахл дорад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "=="
+        },
+        {
+          "key": "B",
+          "text": "||+"
+        },
+        {
+          "key": "C",
+          "text": ">"
+        },
+        {
+          "key": "D",
+          "text": "!="
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "question": "Амали математикии z=x*y чӣ маъно дорад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "гирифтани бақия аз тақсим"
+        },
+        {
+          "key": "B",
+          "text": "амали зарби кардани ду адад+"
+        },
+        {
+          "key": "C",
+          "text": "амалиёти ҷамъ кардани ду адад"
+        },
+        {
+          "key": "D",
+          "text": "амали тақсими ду адад"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "question": "Амалҳои бинарӣ бо чанд операнд иҷро мешаванд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "2+"
+        },
+        {
+          "key": "C",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "question": "Амалҳои унарӣ бо чанд операнд иҷро мешаванд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "3"
+        },
+        {
+          "key": "B",
+          "text": "1+"
+        },
+        {
+          "key": "C",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "question": "Амалҳои тернарӣ бо чанд операнд иҷро мешаванд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "3+"
+        },
+        {
+          "key": "C",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "question": "Ин амал & чӣ ном дорад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "ҷамъи мантиқӣ"
+        },
+        {
+          "key": "B",
+          "text": "зарби мантиқӣ+"
+        },
+        {
+          "key": "C",
+          "text": "тарҳи мантиқӣ"
+        },
+        {
+          "key": "D",
+          "text": "ҳамаи саволҳо дурустанд"
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "question": "Ин амал = = чӣ ном дорад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "ба дараҷа бардоштани ду адад"
+        },
+        {
+          "key": "B",
+          "text": "баробар будани ду операндро муқоиса мекунад+"
+        },
+        {
+          "key": "C",
+          "text": "тарҳи мантиқӣ"
+        },
+        {
+          "key": "D",
+          "text": "баргардонидани адад"
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "question": "Амали z+=y чӣ тавр фаҳмида мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "ба тағйирёбандаи z натиҷаи тарҳ кардани у аз z бахшида мешавад"
+        },
+        {
+          "key": "B",
+          "text": "ба тағйирёбандаи z натиҷаи ҷамъ кардани z ва y бахшида мешавад+"
+        },
+        {
+          "key": "C",
+          "text": "ба тағйирёбандаи z натиҷаи зарб кардани z ва y бахшида мешавад"
+        },
+        {
+          "key": "D",
+          "text": "ҳамаи ҷавобҳо нодурустанд"
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "question": "Ҳамаи матнҳо дар забони барномасозӣ бо чӣ навишта мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "ба матн"
+        },
+        {
+          "key": "B",
+          "text": "бо алифбо+"
+        },
+        {
+          "key": "C",
+          "text": "бо оператори шаклӣ"
+        },
+        {
+          "key": "D",
+          "text": "ҳама саволҳо дурустанд"
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "question": "Дар забони C# кадоме аз ин алифборо истифода мебаранд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "рақамҳои форсӣ"
+        },
+        {
+          "key": "B",
+          "text": "аломатҳои махсус+"
+        },
+        {
+          "key": "C",
+          "text": "ҳарфҳо русӣ"
+        },
+        {
+          "key": "D",
+          "text": "аломатҳои давр"
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "question": "Амалиётҳо аз рӯи миқдори операндҳоро нишон диҳед ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "холӣ"
+        },
+        {
+          "key": "B",
+          "text": "бинарӣ+"
+        },
+        {
+          "key": "C",
+          "text": "чоргона"
+        },
+        {
+          "key": "D",
+          "text": "модалӣ"
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "question": "Кадом намудҳо дар забони C# вуҷуд доранд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "массив"
+        },
+        {
+          "key": "B",
+          "text": "мантиқӣ+"
+        },
+        {
+          "key": "C",
+          "text": "шартҳо"
+        },
+        {
+          "key": "D",
+          "text": "синфҳо"
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "question": "C# ва дигар забонҳои объектӣ аз чӣ иборат аст:",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "қуллаҳо"
+        },
+        {
+          "key": "B",
+          "text": "усулҳо+"
+        },
+        {
+          "key": "C",
+          "text": "саргузашт"
+        },
+        {
+          "key": "D",
+          "text": "ҷавобҳои дуруст вуҷуд надоранд"
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "question": "Ба тағйирёбандаҳои навъи бутун чӣ дохил мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "case"
+        },
+        {
+          "key": "B",
+          "text": "int+"
+        },
+        {
+          "key": "C",
+          "text": "if"
+        },
+        {
+          "key": "D",
+          "text": "float"
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "question": "Кадоме аз ин намуд ба ададҳои бутун дохил мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "float"
+        },
+        {
+          "key": "B",
+          "text": "sbyte+"
+        },
+        {
+          "key": "C",
+          "text": "char"
+        },
+        {
+          "key": "D",
+          "text": "bool"
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "question": "Давраи байни оғози татбиқ ва анҷоми лоиҳа чӣ ном дорад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "марҳилаи лоиҳа"
+        },
+        {
+          "key": "B",
+          "text": "давраи ҳаётии лоиҳа+"
+        },
+        {
+          "key": "C",
+          "text": "натиҷаи лоиҳа"
+        },
+        {
+          "key": "D",
+          "text": "ҳамаи саволҳо дурустанд"
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "question": "Кадоме аз намудҳои зерин даҳӣ аст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "int"
+        },
+        {
+          "key": "B",
+          "text": "decimal+"
+        },
+        {
+          "key": "C",
+          "text": "long"
+        },
+        {
+          "key": "D",
+          "text": "sbyte"
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "question": "Навъи маълумоти рамзиро интихоб кунед?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "bool"
+        },
+        {
+          "key": "B",
+          "text": "char+"
+        },
+        {
+          "key": "C",
+          "text": "ushot"
+        },
+        {
+          "key": "D",
+          "text": "ulong"
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "question": "Навъи маълумоти мантиқиро интихоб кунед?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "char"
+        },
+        {
+          "key": "B",
+          "text": "bool+"
+        },
+        {
+          "key": "C",
+          "text": "ulong"
+        },
+        {
+          "key": "D",
+          "text": "ushot"
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "question": "Роҳи дурусти оғоз кардани тағирёбандаро интихоб кунед?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "int x(10)"
+        },
+        {
+          "key": "B",
+          "text": "int i = 10+"
+        },
+        {
+          "key": "C",
+          "text": "int x = 5, y = 10, z = 12"
+        },
+        {
+          "key": "D",
+          "text": "int k=3-4y"
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "question": "Оператори инкрементро интихоб кунед?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "--"
+        },
+        {
+          "key": "B",
+          "text": "+++"
+        },
+        {
+          "key": "C",
+          "text": "*-"
+        },
+        {
+          "key": "D",
+          "text": "*+"
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "question": "Оператори декрементро интихоб кунед?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "++"
+        },
+        {
+          "key": "B",
+          "text": "--+"
+        },
+        {
+          "key": "C",
+          "text": "*-"
+        },
+        {
+          "key": "D",
+          "text": "*+"
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "question": "Дар забони Си Шарп, синфи усулҳои математикӣ кадом аст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "синфи- age."
+        },
+        {
+          "key": "B",
+          "text": "синфи - Math.+"
+        },
+        {
+          "key": "C",
+          "text": "синфи - string."
+        },
+        {
+          "key": "D",
+          "text": "синфи – value"
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "question": "Барои ба даст овардани маълумоте, ки корбар дастӣ ворид кардааст (яъне аз консол), кадом фармонҳо истифода мешаванд.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Сonsole.WriteLine()"
+        },
+        {
+          "key": "B",
+          "text": "Console.ReadLine()+"
+        },
+        {
+          "key": "C",
+          "text": "ҳарду фармон мувофиқ нестанд"
+        },
+        {
+          "key": "D",
+          "text": "ҳарду фармон мувофиқанд"
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "question": "Барои дар экран хориҷ кардани паём, кадом протседура истифода бурда мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Console.ReadLine"
+        },
+        {
+          "key": "B",
+          "text": "Console.WriteLine+"
+        },
+        {
+          "key": "C",
+          "text": "Console.Read"
+        },
+        {
+          "key": "D",
+          "text": "Ҳамаи саволҳо дурустанд"
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "question": "Барои дар экран хориҷ кардани паём, кадом протседура истифода бурда мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Console.ReadLine"
+        },
+        {
+          "key": "B",
+          "text": "Console.Write+"
+        },
+        {
+          "key": "C",
+          "text": "Console.СазХат"
+        },
+        {
+          "key": "D",
+          "text": "Console.Read"
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "question": "Кадоме аз инҳо ба оператори муносибат дохиланд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "<!"
+        },
+        {
+          "key": "B",
+          "text": "!=+"
+        },
+        {
+          "key": "C",
+          "text": "?"
+        },
+        {
+          "key": "D",
+          "text": "&&"
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "question": "Операторҳои мантиқиро интихоб кунед ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "}}"
+        },
+        {
+          "key": "B",
+          "text": "!+"
+        },
+        {
+          "key": "C",
+          "text": ">=="
+        },
+        {
+          "key": "D",
+          "text": "<="
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "question": "Операторҳои мантиқиро нишон диҳед?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "%%"
+        },
+        {
+          "key": "B",
+          "text": "!=+"
+        },
+        {
+          "key": "C",
+          "text": "&r"
+        },
+        {
+          "key": "D",
+          "text": ">"
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "question": "Дар забони Си Sharp усулҳои математикӣ кадом аст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "синф - age"
+        },
+        {
+          "key": "B",
+          "text": "синф - Math.+"
+        },
+        {
+          "key": "C",
+          "text": "синфи - string."
+        },
+        {
+          "key": "D",
+          "text": "синфи- value"
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "question": "Чӣ тавр функсияи математикии Sin дар C# дуруст навишта мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Math.Asin"
+        },
+        {
+          "key": "B",
+          "text": "Math.Sin()+"
+        },
+        {
+          "key": "C",
+          "text": "Asin.Math"
+        },
+        {
+          "key": "D",
+          "text": "Math.s.Sin"
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "question": "Чӣ тавр функсияи математикии Сos дар C# дуруст навишта мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Математика"
+        },
+        {
+          "key": "B",
+          "text": "Math.Cos()+"
+        },
+        {
+          "key": "C",
+          "text": "Сos.Math"
+        },
+        {
+          "key": "D",
+          "text": "Math.s.Sin"
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "question": "Чӣ тавр ба таври математикӣ |x| дар C# дуруст ба расмият дароварда мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Math.Tan"
+        },
+        {
+          "key": "B",
+          "text": "Math.Asin"
+        },
+        {
+          "key": "C",
+          "text": "Math.Abs(x)+"
+        },
+        {
+          "key": "D",
+          "text": "Math.Cos"
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "question": "Решаи квадратӣ дар C Sharp чӣ гуна ба таври математикӣ ифода карда мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Math.Asqrt"
+        },
+        {
+          "key": "B",
+          "text": "Math.Sqrt()+"
+        },
+        {
+          "key": "C",
+          "text": "Math.Abs"
+        },
+        {
+          "key": "D",
+          "text": "SQRT.Abc"
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "question": "Амали бадараҷабардори чӣ тавр дар C Sharp навишта мешавад мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Math.Asqrt"
+        },
+        {
+          "key": "B",
+          "text": "Math.Pow()+"
+        },
+        {
+          "key": "C",
+          "text": "Math. Abs"
+        },
+        {
+          "key": "D",
+          "text": "Math.Sqrt"
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "question": "Истифода бурдани оператори инкремент ё декремент дар варианти зеринро интихоб кунед?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "x = x +1"
+        },
+        {
+          "key": "B",
+          "text": "x+=5+"
+        },
+        {
+          "key": "C",
+          "text": "z=++5"
+        },
+        {
+          "key": "D",
+          "text": "ҳамаи ҷавобҳо дурустанд"
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "question": "Оператори % чӣ вазифаро иҷро мекунад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Функсияи тригонометриро бармегардонад"
+        },
+        {
+          "key": "B",
+          "text": "Бақия аз тақсимро иҷро мекунад+"
+        },
+        {
+          "key": "C",
+          "text": "Ҳеҷ кадоме аз гуфтаҳои боло"
+        },
+        {
+          "key": "D",
+          "text": "Фоизи маблағро бармегардонад"
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "question": "Барои дар C# эълон кардани константа кадом калимаро истифода мебаранд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "static"
+        },
+        {
+          "key": "B",
+          "text": "const+"
+        },
+        {
+          "key": "C",
+          "text": "final"
+        },
+        {
+          "key": "D",
+          "text": "Readonly"
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "question": "Чӣ тавр шумо метавонед намунаи синфро дар C# эҷод кунед?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "instanceOf MyClass"
+        },
+        {
+          "key": "B",
+          "text": "class MyClass"
+        },
+        {
+          "key": "C",
+          "text": "create MyClass"
+        },
+        {
+          "key": "D",
+          "text": "new MyClass()+"
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "question": "Чӣ тавр шумо метавонед истисноро дар C# идора кунед?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "if-else оператором"
+        },
+        {
+          "key": "B",
+          "text": "try-catch блоком+"
+        },
+        {
+          "key": "C",
+          "text": "switch-case конструкцией"
+        },
+        {
+          "key": "D",
+          "text": "while циклом"
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "question": "Массив дар забони барномасозии C# бо кадом тарз эълон кардан мумкин аст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "int arr = {1, 2, 3}"
+        },
+        {
+          "key": "B",
+          "text": "int [] arr = {1, 2, 3}+"
+        },
+        {
+          "key": "C",
+          "text": "Array arr = new Array()"
+        },
+        {
+          "key": "D",
+          "text": "Массивҳои дар C# дастгирӣ намешаванд."
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "question": "Кадом оператор барои санҷиши баробарии ду қимат дар C# истифода мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "!="
+        },
+        {
+          "key": "B",
+          "text": "==+"
+        },
+        {
+          "key": "C",
+          "text": "="
+        },
+        {
+          "key": "D",
+          "text": "^"
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "question": "Калимаҳои try, catch и finally чӣ нақши калидӣ мебозанд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Барои муайян кардани шартҳо дар як давр"
+        },
+        {
+          "key": "B",
+          "text": "Барои коркарди истисноҳо+"
+        },
+        {
+          "key": "C",
+          "text": "Муайян кардани усулҳои беном"
+        },
+        {
+          "key": "D",
+          "text": "Барои эълон кардани конструкторҳо"
+        }
+      ]
+    },
+    {
+      "number": 63,
+      "question": "Кадом оператор барои бахшиш ё ин ки таъинот дар C# истифода мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "=="
+        },
+        {
+          "key": "B",
+          "text": "=+"
+        },
+        {
+          "key": "C",
+          "text": "==="
+        },
+        {
+          "key": "D",
+          "text": "!="
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "question": "Кадом намуди додаҳоро C# барои кор бо додаҳои рамзӣ дастгирӣ мекунад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "byte"
+        },
+        {
+          "key": "B",
+          "text": "char+"
+        },
+        {
+          "key": "C",
+          "text": "string"
+        },
+        {
+          "key": "D",
+          "text": "Bool"
+        }
+      ]
+    },
+    {
+      "number": 65,
+      "question": "Шарҳи яксатра дар C# -ро интихоб кунед?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "/*"
+        },
+        {
+          "key": "B",
+          "text": "//+"
+        },
+        {
+          "key": "C",
+          "text": "#"
+        },
+        {
+          "key": "D",
+          "text": "<!>"
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "question": "Барои кор бо қиматҳои сатр дар C#, кадом навъи маълумот истифода мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "char"
+        },
+        {
+          "key": "B",
+          "text": "string+"
+        },
+        {
+          "key": "C",
+          "text": "byte"
+        },
+        {
+          "key": "D",
+          "text": "Bool"
+        }
+      ]
+    },
+    {
+      "number": 67,
+      "question": "Кадом намуди додаҳо барои нигоҳ доштани ададҳои ҳақиқӣ дар C# истифода мешаванд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "int"
+        },
+        {
+          "key": "B",
+          "text": "double+"
+        },
+        {
+          "key": "C",
+          "text": "char"
+        },
+        {
+          "key": "D",
+          "text": "long"
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "question": "Барои нигоҳ доштани қиматҳои бутуни калон дар C# кадом навъи маълумот истифода мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "float"
+        },
+        {
+          "key": "B",
+          "text": "long+"
+        },
+        {
+          "key": "C",
+          "text": "double"
+        },
+        {
+          "key": "D",
+          "text": "decimal"
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "question": "Кадом метод дар C# эълон мекунанд, ки қиматро барнагардонад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "int"
+        },
+        {
+          "key": "B",
+          "text": "void+"
+        },
+        {
+          "key": "C",
+          "text": "string"
+        },
+        {
+          "key": "D",
+          "text": "return"
+        }
+      ]
+    },
+    {
+      "number": 70,
+      "question": "Варианти дурусти эълон кардани массиви дученака барои ададҳои бутунро интихоб кунед",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "int[,] array = new int[10]+"
+        },
+        {
+          "key": "B",
+          "text": "int(,) array = new int [10]"
+        },
+        {
+          "key": "C",
+          "text": "int array = new int[10]"
+        },
+        {
+          "key": "D",
+          "text": "int[] array = new int[10]"
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "question": "Оператори if дар C# чӣ нақшро иҷро мекунад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Оператор барои иҷро кардани давр"
+        },
+        {
+          "key": "B",
+          "text": "Оператор барои тафтиши шарт+"
+        },
+        {
+          "key": "C",
+          "text": "Оператор барои эълони усул"
+        },
+        {
+          "key": "D",
+          "text": "Оператор барои иҷрои амалҳои математикӣ"
+        }
+      ]
+    },
+    {
+      "number": 72,
+      "question": "Чӣ тавр ба элементи массив аз рӯи индекс дар C# дастрасӣ пайдо кардан мумкин аст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "array(index)"
+        },
+        {
+          "key": "B",
+          "text": "array[index]+"
+        },
+        {
+          "key": "C",
+          "text": "array{index}"
+        },
+        {
+          "key": "D",
+          "text": "array.index"
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "question": "Оператори for дар C# чӣ функсияро иҷро мекунад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Оператори эҷоди синф"
+        },
+        {
+          "key": "B",
+          "text": "Оператор барои иҷрои давр бо шарти пешакӣ+"
+        },
+        {
+          "key": "C",
+          "text": "Оператори эъломияи тағирёбанда"
+        },
+        {
+          "key": "D",
+          "text": "Оператор барои таъин кардани арзиш ба тағирёбанда"
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "question": "Барои нигоҳ доштани қиматҳои хурди ҳақиқӣ дар C# кадом навъи маълумот истифода мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "int"
+        },
+        {
+          "key": "B",
+          "text": "float+"
+        },
+        {
+          "key": "C",
+          "text": "double"
+        },
+        {
+          "key": "D",
+          "text": "decimal"
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "question": "Барномае, ки дар С# сохта шудааст чӣ ном дорад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "рамзи кушода"
+        },
+        {
+          "key": "B",
+          "text": "рамзи иҷрошаванда+"
+        },
+        {
+          "key": "C",
+          "text": "рамзи махсус"
+        },
+        {
+          "key": "D",
+          "text": "рамзи дохили"
+        }
+      ]
+    },
+    {
+      "number": 76,
+      "question": "Ба амалњои унарї кадоме аз инњо дохил мешаванд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "-"
+        },
+        {
+          "key": "B",
+          "text": "+++"
+        },
+        {
+          "key": "C",
+          "text": "*"
+        },
+        {
+          "key": "D",
+          "text": "//"
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "question": "Давр бо шарти пешакӣ бо кадом калимаи хизматӣ муайян мегардад.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "FOR"
+        },
+        {
+          "key": "B",
+          "text": "WHILE+"
+        },
+        {
+          "key": "C",
+          "text": "REPEAT"
+        },
+        {
+          "key": "D",
+          "text": "IF."
+        }
+      ]
+    },
+    {
+      "number": 78,
+      "question": "Кадом ифодаҳо хатогии синтаксисӣ надоранд?.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "__1/__2*0.1111e002"
+        },
+        {
+          "key": "B",
+          "text": "(a+2)/(a-2)+"
+        },
+        {
+          "key": "C",
+          "text": "(w – 1) / 2e - 3"
+        },
+        {
+          "key": "D",
+          "text": "Ҳамаи ҷавобҳо нодурустанд"
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "question": "Дар оператори бахшиши summa = sqrt(x)+3*a тайғирёбандаҳоро нишон диҳед:",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "x, a"
+        },
+        {
+          "key": "B",
+          "text": "a, x, summa+"
+        },
+        {
+          "key": "C",
+          "text": "sqrt,x,a"
+        },
+        {
+          "key": "D",
+          "text": "summa, sqrt, x, a"
+        }
+      ]
+    },
+    {
+      "number": 80,
+      "question": "Қимати тағйирёбандаи d барои а=2, b=3, с=4 ба чанд баробар мешавад? if (a<b && b<c) d= c-a+b; еlse if (a>b && b>c) d= a-b+c; еlse if (a>b && b<c) d= a-c+b;",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "2"
+        },
+        {
+          "key": "C",
+          "text": "5+"
+        },
+        {
+          "key": "D",
+          "text": "3"
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "question": "Дар натиҷаи иҷрои пайдарпаии операторҳо x=sqrt(16); y=sqrt(4)-abs(-2); ListBox1.Items.Add (“x=”+x+” ,”+y) дар равзвнаи кадом натиҷаи чоп мешуд",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "х=0, y= -1"
+        },
+        {
+          "key": "B",
+          "text": "x=4, y= 0+"
+        },
+        {
+          "key": "C",
+          "text": "x=4, y= 6"
+        },
+        {
+          "key": "D",
+          "text": "x=1, y= 0"
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "question": "Қимати c барои а=2, b=4, с=3 ёбед? while (a<b) { с= c+a*b; а= a+1; }",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "10"
+        },
+        {
+          "key": "B",
+          "text": "11+"
+        },
+        {
+          "key": "C",
+          "text": "4"
+        },
+        {
+          "key": "D",
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "number": 83,
+      "question": "Дар ин сатр навъи тағирёбанда кадом аст: int tan;?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "хақиқӣ"
+        },
+        {
+          "key": "B",
+          "text": "бутун+"
+        },
+        {
+          "key": "C",
+          "text": "сатрӣ"
+        },
+        {
+          "key": "D",
+          "text": "мантиқӣ"
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "question": "Ин оператори С# барои чӣ хизмат мекунад: for(ифода1; ифода2; ифода3) оператор;?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "гузариши шартӣ"
+        },
+        {
+          "key": "B",
+          "text": "ташкили давр (сикл)+"
+        },
+        {
+          "key": "C",
+          "text": "барориши қимат"
+        },
+        {
+          "key": "D",
+          "text": "воридсозии қимат"
+        }
+      ]
+    },
+    {
+      "number": 85,
+      "question": "Дар ин сатр навъи тағирёбанда кадом аст: single a;",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "хақиқӣ+"
+        },
+        {
+          "key": "B",
+          "text": "бутун"
+        },
+        {
+          "key": "C",
+          "text": "сатрӣ"
+        },
+        {
+          "key": "D",
+          "text": "мантиқӣ"
+        }
+      ]
+    },
+    {
+      "number": 86,
+      "question": "Ин барнома кадом кимати y-ро медихад? Int x,y; x=9; y= x % 2; y+=x; textBox1.Text=ConvertToString(y);",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "11"
+        },
+        {
+          "key": "B",
+          "text": "10+"
+        },
+        {
+          "key": "C",
+          "text": "9"
+        },
+        {
+          "key": "D",
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "number": 87,
+      "question": "Ҳангоми иҷрои пайдарпаии командаҳои a=1.0; b=3; x=(a+b)/a*b-a; қимати тайғирёбандаи х ба чӣ баробар мешавад.",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "13"
+        },
+        {
+          "key": "B",
+          "text": "11+"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "number": 88,
+      "question": "Дар оператори башиши summa = Math.Sqrt(x)+3*a тайғирёбандаҳои ..... вомехуранд:",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "x, a"
+        },
+        {
+          "key": "B",
+          "text": "a, x, summa+"
+        },
+        {
+          "key": "C",
+          "text": "sqrt,x,a"
+        },
+        {
+          "key": "D",
+          "text": "summa, sqrt, x, a"
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "question": "Дар куҷо массив дуруст сохта шудааст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "int arr = [2, 5]"
+        },
+        {
+          "key": "B",
+          "text": "int[] arr = new int [2] {2, 5}; $С) int arr = {2, 5}+"
+        },
+        {
+          "key": "D",
+          "text": "int[] arr = new Array [2, 5]"
+        },
+        {
+          "key": "E",
+          "text": "int arr[] = {2, 5}"
+        }
+      ]
+    },
+    {
+      "number": 90,
+      "question": "Нишонаи оператори \"ВА\"-ро нишон диҳед?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "and"
+        },
+        {
+          "key": "B",
+          "text": "&&+"
+        },
+        {
+          "key": "C",
+          "text": "&"
+        },
+        {
+          "key": "D",
+          "text": "Ҳамаи ҷавобҳо дурустанд"
+        }
+      ]
+    },
+    {
+      "number": 91,
+      "question": "Try-catch барои чӣ пешбини шудааст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "барои кор бо файл"
+        },
+        {
+          "key": "B",
+          "text": "барои кор бо истисно+"
+        },
+        {
+          "key": "C",
+          "text": "барои кор бо сифн"
+        },
+        {
+          "key": "D",
+          "text": "барои кор бо базаи маълумот"
+        }
+      ]
+    },
+    {
+      "number": 92,
+      "question": "Кадом даврҳо дар забони барномасозии C# вуҷуд доранд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "for, while, foreach,if"
+        },
+        {
+          "key": "B",
+          "text": "for, while, do while, foreach+"
+        },
+        {
+          "key": "C",
+          "text": "for, while, do while,rez"
+        },
+        {
+          "key": "D",
+          "text": "for, while,try"
+        },
+        {
+          "key": "E",
+          "text": "for,catch"
+        }
+      ]
+    },
+    {
+      "number": 93,
+      "question": "Натиҷаи дурусти маълумот ба консол дар куҷост?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "print(\"Hi\")"
+        },
+        {
+          "key": "B",
+          "text": "Console.WriteLine(\"Hi\")+"
+        },
+        {
+          "key": "C",
+          "text": "сonsole.log(\"Hi\")"
+        },
+        {
+          "key": "D",
+          "text": "Console.write(\"Hi\")"
+        }
+      ]
+    },
+    {
+      "number": 94,
+      "question": "Нишонаи оператори \"Ё\"-ро нишон диҳед?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "!"
+        },
+        {
+          "key": "B",
+          "text": "||+"
+        },
+        {
+          "key": "C",
+          "text": "! ="
+        },
+        {
+          "key": "D",
+          "text": "OR"
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "question": "Доимиҳои рамзӣ дар кадом шаклҳо навишта мешаванд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "рамзӣ"
+        },
+        {
+          "key": "B",
+          "text": "апостроф(дар нохунак)+"
+        },
+        {
+          "key": "C",
+          "text": "аломат дар намуди рамзи шонздаҳӣ"
+        },
+        {
+          "key": "D",
+          "text": "ҳамаи саволҳо нодурустанд"
+        }
+      ]
+    },
+    {
+      "number": 96,
+      "question": "Чӣ тавр решаи квадратии адади х-ро дар С# навишта мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sqrt(x)"
+        },
+        {
+          "key": "B",
+          "text": "Math.Sqrt(x)+"
+        },
+        {
+          "key": "C",
+          "text": "Arithmetic.sqrt(x)"
+        },
+        {
+          "key": "D",
+          "text": "Summ.Koren(x)"
+        }
+      ]
+    },
+    {
+      "number": 97,
+      "question": "Нишонаи оператори \"НЕ\"-ро нишон диҳед?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Not"
+        },
+        {
+          "key": "B",
+          "text": "!+"
+        },
+        {
+          "key": "C",
+          "text": "No"
+        },
+        {
+          "key": "D",
+          "text": "!="
+        }
+      ]
+    },
+    {
+      "number": 98,
+      "question": "Адади с ба чӣ баробар мешавад, агар int a = 10; int b = 4; int c = a % b;",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "11"
+        },
+        {
+          "key": "B",
+          "text": "2+"
+        },
+        {
+          "key": "C",
+          "text": "3"
+        },
+        {
+          "key": "D",
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "number": 99,
+      "question": "Адади с ба чӣ баробар мешавад, агар int a = 10; int b = 4; bool c = (a == 10 && b ==",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "4"
+        },
+        {
+          "key": "B",
+          "text": "True+"
+        },
+        {
+          "key": "C",
+          "text": "False"
+        },
+        {
+          "key": "D",
+          "text": "Null"
+        },
+        {
+          "key": "E",
+          "text": "14"
+        }
+      ]
+    },
+    {
+      "number": 100,
+      "question": "Адади с ба чӣ баробар мешавад, агар int a = 0; int c = a--;",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Нул"
+        },
+        {
+          "key": "B",
+          "text": "0+"
+        },
+        {
+          "key": "C",
+          "text": "-1"
+        },
+        {
+          "key": "D",
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "number": 101,
+      "question": "Адади с ба чӣ баробар мешавад, агар int a = 0; int c = -a;",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Нул"
+        },
+        {
+          "key": "B",
+          "text": "-1+"
+        },
+        {
+          "key": "C",
+          "text": "0"
+        },
+        {
+          "key": "D",
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "number": 102,
+      "question": "Адади d ба чӣ баробар мешавад int a = 0 бошад ; int b = a++; int c = 0; int d = a + b + c + 3;",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "3"
+        },
+        {
+          "key": "B",
+          "text": "4+"
+        },
+        {
+          "key": "C",
+          "text": "False"
+        },
+        {
+          "key": "D",
+          "text": "True"
+        }
+      ]
+    },
+    {
+      "number": 103,
+      "question": "Операторҳои шартӣ барои чӣ хизмат мекунанд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Барои муқаррар кардани матн барои корбар"
+        },
+        {
+          "key": "B",
+          "text": "Барои шоханоккунии барнома+"
+        },
+        {
+          "key": "C",
+          "text": "Барои ҳамҷоя кардани барнома"
+        },
+        {
+          "key": "D",
+          "text": "Ҷавобҳо нодурустанд"
+        }
+      ]
+    },
+    {
+      "number": 104,
+      "question": "Номи ин оператори \"?:\" чӣ аст?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Пурсиш"
+        },
+        {
+          "key": "B",
+          "text": "Оператори сегона(тернарӣ)+"
+        },
+        {
+          "key": "C",
+          "text": "Оператори мустақим"
+        },
+        {
+          "key": "D",
+          "text": "Оператори ҳудудӣ"
+        }
+      ]
+    },
+    {
+      "number": 105,
+      "question": "Массив чист?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Маҷмӯи қиматҳои матнии Юникод, ки бо тартиби тасодуфӣ нигоҳ дошта мешаванд."
+        },
+        {
+          "key": "B",
+          "text": "Маҷмӯи намудҳои якхелаи додаҳо, ки пайдарпай дар хотира нигоҳ дошта мешаванд+"
+        },
+        {
+          "key": "C",
+          "text": "Маҷмӯи маълумоти навъи int (32-бит адад)"
+        },
+        {
+          "key": "D",
+          "text": "Тағйирёбанда"
+        }
+      ]
+    },
+    {
+      "number": 106,
+      "question": "Кадом намудҳои массивҳо мавҷуданд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Гуногун"
+        },
+        {
+          "key": "B",
+          "text": "Якченака ва бисёрченака+"
+        },
+        {
+          "key": "C",
+          "text": "Содда ва мураккаб"
+        },
+        {
+          "key": "D",
+          "text": "Чандирӣ ва амадӣ"
+        }
+      ]
+    },
+    {
+      "number": 107,
+      "question": "Давр чист ва онҳо барои чӣ хизмат мекунанд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Давраҳо барои иҷро кардани як матни махсус чанд маротиба истифода мешаванд"
+        },
+        {
+          "key": "B",
+          "text": "Давраҳо барои иҷро кардани код якчанд маротиба истифода мешаванд.+"
+        },
+        {
+          "key": "C",
+          "text": "Давраҳо барои нигоҳ доштани маълумот якчанд маротиба истифода мешаванд."
+        },
+        {
+          "key": "D",
+          "text": "Доиравҳо барои бе хато иҷро кардани код истифода мешаванд."
+        }
+      ]
+    },
+    {
+      "number": 108,
+      "question": "Кадом намудҳои даврҳо мавҷуданд?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Калон ва хурд"
+        },
+        {
+          "key": "B",
+          "text": "for, while, do-while, foreach+"
+        },
+        {
+          "key": "C",
+          "text": "Доиравӣ, Foreach, Давраи дукарата, чандкарата"
+        },
+        {
+          "key": "D",
+          "text": "ref, out, static, root"
+        }
+      ]
+    },
+    {
+      "number": 109,
+      "question": "C# чист?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Забони барномасозии скриптӣ"
+        },
+        {
+          "key": "B",
+          "text": "Забони барномасозии объектӣ-нигаронӣ (ООП), ки аз ҷониби Microsoft таҳия шудааст.+"
+        },
+        {
+          "key": "C",
+          "text": "Чаҳорчӯбаи корӣ (framework) барои рушди веб"
+        },
+        {
+          "key": "D",
+          "text": "Ҳамаи ҷавобҳо дурустанд"
+        }
+      ]
+    },
+    {
+      "number": 110,
+      "question": "Кадом калимаи калидӣ барои муайян кардани синф (class) дар C# истифода мешавад?",
+      "type": "single_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "struct"
+        },
+        {
+          "key": "B",
+          "text": "class+"
+        },
+        {
+          "key": "C",
+          "text": "interface"
+        },
+        {
+          "key": "D",
+          "text": "type"
+        }
+      ]
+    },
+    {
+      "number": 1,
+      "question": "Кадоме аз инҳо калимаи калидӣ дар C# мебошад?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "case+"
+        },
+        {
+          "key": "B",
+          "text": "if+"
+        },
+        {
+          "key": "C",
+          "text": "that"
+        },
+        {
+          "key": "D",
+          "text": "њеҷ кадоме аз гуфтаҳои боло"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "question": "Кадом намуди давр пеш аз иҷрои аввалин давр шартро тафтиш мекунад?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "do-while+"
+        },
+        {
+          "key": "B",
+          "text": "while+"
+        },
+        {
+          "key": "C",
+          "text": "goto"
+        },
+        {
+          "key": "D",
+          "text": "break"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "question": "Операторҳои муносибатро номбар кунед ?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "<+"
+        },
+        {
+          "key": "B",
+          "text": ">+"
+        },
+        {
+          "key": "C",
+          "text": "= =+"
+        },
+        {
+          "key": "D",
+          "text": "&&"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "question": "Операторҳои мантиқиро интихоб кунед?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "||+"
+        },
+        {
+          "key": "B",
+          "text": "!+"
+        },
+        {
+          "key": "C",
+          "text": "!="
+        },
+        {
+          "key": "D",
+          "text": "|"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "question": "Алифбои C# чиро дар бар мегирад?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "рақамҳо+"
+        },
+        {
+          "key": "B",
+          "text": "ҳарфҳо+"
+        },
+        {
+          "key": "C",
+          "text": "аломатҳои махсус+"
+        },
+        {
+          "key": "D",
+          "text": "ҳамаи ҷавобҳо нодурустанд"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "question": "Амалиётҳо аз рӯи миқдори операндҳо ба кадом хелҳо ҷудо мешаванд?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "унарӣ+"
+        },
+        {
+          "key": "B",
+          "text": "бинарӣ+"
+        },
+        {
+          "key": "C",
+          "text": "тернарӣ+"
+        },
+        {
+          "key": "D",
+          "text": "модалӣ"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "question": "Намудҳои додаҳо дар забони C# кадомҳоянд?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "содда+"
+        },
+        {
+          "key": "B",
+          "text": "мураккаб+"
+        },
+        {
+          "key": "C",
+          "text": "фигуравӣ"
+        },
+        {
+          "key": "D",
+          "text": "сохташуда (асосӣ)"
+        },
+        {
+          "key": "E",
+          "text": "аз тарафи барномасоз муайян карда мешавад"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "question": "Кадом намудҳо дар забони C# муҳим ҳисобида мешаванд:",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "мантиқӣ+"
+        },
+        {
+          "key": "B",
+          "text": "арифметикӣ+"
+        },
+        {
+          "key": "C",
+          "text": "сохторҳо"
+        },
+        {
+          "key": "D",
+          "text": "шартҳо"
+        },
+        {
+          "key": "E",
+          "text": "синфҳо"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "question": "Синф дар C# ва дигар забонҳои объектӣ аз чӣ иборат аст?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "майдонхо+"
+        },
+        {
+          "key": "B",
+          "text": "усулҳо+"
+        },
+        {
+          "key": "C",
+          "text": "ҳодисаҳо+"
+        },
+        {
+          "key": "D",
+          "text": "қуллаҳо"
+        },
+        {
+          "key": "E",
+          "text": "саргузашт"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "question": "Кадоме аз намудҳои додаҳои зерин ададҳои бутун мебошанд?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "sbyte+"
+        },
+        {
+          "key": "B",
+          "text": "int+"
+        },
+        {
+          "key": "C",
+          "text": "char"
+        },
+        {
+          "key": "D",
+          "text": "bool"
+        },
+        {
+          "key": "E",
+          "text": "float"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "question": "Кадоме аз намудҳои додаҳои зерин нуқтаи шинокунанда аст?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "int"
+        },
+        {
+          "key": "B",
+          "text": "double+"
+        },
+        {
+          "key": "C",
+          "text": "float+"
+        },
+        {
+          "key": "D",
+          "text": "short"
+        },
+        {
+          "key": "E",
+          "text": "long"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "question": "Дар экран хориҷ кардани паём, кадом протседурҳо истифода бурда мешавад?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Console.WriteLine+"
+        },
+        {
+          "key": "B",
+          "text": "Console.Write+"
+        },
+        {
+          "key": "C",
+          "text": "Console.Read"
+        },
+        {
+          "key": "D",
+          "text": "Console.ReadLine"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "question": "Операторҳои муқоисакуниро интихоб кунед?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "<+"
+        },
+        {
+          "key": "B",
+          "text": ">+"
+        },
+        {
+          "key": "C",
+          "text": "!="
+        },
+        {
+          "key": "D",
+          "text": "^"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "question": "Операторҳои муносибатро кадомҳоянд?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "<=+"
+        },
+        {
+          "key": "B",
+          "text": ">=+"
+        },
+        {
+          "key": "C",
+          "text": "||"
+        },
+        {
+          "key": "D",
+          "text": "&"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "question": "Намудҳои операторҳои мантиқиро номбар кунед?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "&+"
+        },
+        {
+          "key": "B",
+          "text": "&&+"
+        },
+        {
+          "key": "C",
+          "text": "!"
+        },
+        {
+          "key": "D",
+          "text": "<="
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "question": "Чанд намуди шарҳ дар забони C# вуҷуд дорад.",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "як сатра+"
+        },
+        {
+          "key": "B",
+          "text": "бисерсатра+"
+        },
+        {
+          "key": "C",
+          "text": "сатри холи"
+        },
+        {
+          "key": "D",
+          "text": "сатри дуракама"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "question": "Намудҳои шарҳу эҳзоҳро дар забони C# нишон диҳед?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "//+"
+        },
+        {
+          "key": "B",
+          "text": "/* */+"
+        },
+        {
+          "key": "C",
+          "text": "!_____________"
+        },
+        {
+          "key": "D",
+          "text": "? & ?"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "question": "Функсияҳо стандарти математикӣ кадомҳоянд?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Math.Round+"
+        },
+        {
+          "key": "B",
+          "text": "Math.Exp+"
+        },
+        {
+          "key": "C",
+          "text": "Math.Pow+"
+        },
+        {
+          "key": "D",
+          "text": "Math.Src"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "question": "Дар C# кадом намуди даврҳоро истифода бурдан мумкин аст?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "for, while+"
+        },
+        {
+          "key": "B",
+          "text": "foreach, while+"
+        },
+        {
+          "key": "C",
+          "text": "loop, do-while, switch"
+        },
+        {
+          "key": "D",
+          "text": "while, try-catch, switch"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "question": "Ҳар як таѓйирёбанда дар худ чї дорад?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "намуд+"
+        },
+        {
+          "key": "B",
+          "text": "ном+"
+        },
+        {
+          "key": "C",
+          "text": "ќимат+"
+        },
+        {
+          "key": "D",
+          "text": "сатр"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "question": "Cохторњои шатрї дар С# кадомњоянд?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "If…..else+"
+        },
+        {
+          "key": "B",
+          "text": "swich…case+"
+        },
+        {
+          "key": "C",
+          "text": "if….end"
+        },
+        {
+          "key": "D",
+          "text": "sub…case"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "question": "Намудҳои алгоритмро номбар кунед ?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "хаттӣ+"
+        },
+        {
+          "key": "B",
+          "text": "шоханок+"
+        },
+        {
+          "key": "C",
+          "text": "даврӣ+"
+        },
+        {
+          "key": "D",
+          "text": "симметрӣ"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "question": "Кадом қиматҳои ба доимиҳо дахл доранд?",
+      "type": "multiple_choice",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pi+"
+        },
+        {
+          "key": "B",
+          "text": "Exp+"
+        },
+        {
+          "key": "C",
+          "text": "Гамма"
+        },
+        {
+          "key": "D",
+          "text": "алфа"
+        }
+      ]
+    },
+    {
+      "number": 1,
+      "question": "Ба саволҳои зерин ҷавобҳои мувофиқро ёбед",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "Тарҷумаи барномаро аз забони барномасозӣ ба забони коди мошиниро чӣ меноманд.",
+          "right_key": "1",
+          "right_text": "транслятсия"
+        },
+        {
+          "left_key": "B",
+          "left_text": "Оператори forech кадом намуди оператор аст.",
+          "right_key": "2",
+          "right_text": "даврӣ"
+        },
+        {
+          "left_key": "C",
+          "left_text": "Раванди тафтиши дурустии барнома чӣ ном дорад",
+          "right_key": "3",
+          "right_text": "Санҷиш(тестирование)"
+        },
+        {
+          "left_key": "D",
+          "left_text": "Ифодаҳо аз операндҳои - ..., ..., ..., - бо аломатҳои амалиёт ва қавсҳо муттаҳид карда мешаванд",
+          "right_key": "4",
+          "right_text": "констант, тағйирёбанда, функсия"
+        },
+        {
+          "left_key": "E",
+          "left_text": "Оператор шартиро нишон диҳед",
+          "right_key": "5",
+          "right_text": "if…else, switch"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "question": "Дар асоси савоҳои зерин ҷавобҳои мувофиқро ёбед",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "Забони барномасозии С# чӣ гуна забон аст?",
+          "right_key": "1",
+          "right_text": "ба объект нигаронидашуда"
+        },
+        {
+          "left_key": "B",
+          "left_text": "Оё навъи String чӣ гуна қимат аст",
+          "right_key": "2",
+          "right_text": "истинодӣ"
+        },
+        {
+          "left_key": "C",
+          "left_text": "Намуди Bool кадом намуди қиматро нигоҳ медорад",
+          "right_key": "3",
+          "right_text": "қимати ҳақиқӣ ё нодуруст"
+        },
+        {
+          "left_key": "D",
+          "left_text": "Дар зери сарбории аз ҳад зиёди амалиёт мавҷудияти якчанд татбиқи ҳамон як........... фаҳмида мешавад",
+          "right_key": "4",
+          "right_text": "амалиёт"
+        },
+        {
+          "left_key": "E",
+          "left_text": "Навъи маълумот bool кадом қиматҳоро қабул карда метавонад.",
+          "right_key": "5",
+          "right_text": "true и false"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "question": "Дар асоси савоҳои зерин ҷавобҳои мувофиқро ёбед",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "Амали z+=y чӣ тавр фаҳмида мешавад?",
+          "right_key": "1",
+          "right_text": "ба тағйирёбандаи z натиҷаи ҷамъ кардани z ва y бахшида мешавад"
+        },
+        {
+          "left_key": "B",
+          "left_text": "Амалҳои бинарӣ бо чанд операнд иҷро мешаванд",
+          "right_key": "2",
+          "right_text": "ду"
+        },
+        {
+          "left_key": "C",
+          "left_text": ".NET Framework чиро таъмин мекунад?",
+          "right_key": "3",
+          "right_text": "платформаи пурқувват барои эҷоди барномаҳо"
+        },
+        {
+          "left_key": "D",
+          "left_text": "Тартиби дурусти афзалиятҳоро барои амалиёти дуӣ(бинарӣ) кадом операторҳо муайян мекунанд:",
+          "right_key": "4",
+          "right_text": "арифметикї, муносибатњо, мантиќї"
+        },
+        {
+          "left_key": "E",
+          "left_text": "Ҳамаи барномаҳои консолӣ дар иҷрои худро аз кадом метод оғоз мекунанд?",
+          "right_key": "5",
+          "right_text": "Main"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "question": "Дар асоси савоҳои зерин ҷавобҳои мувофиқро ёбед",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "Қоидаи ҳисобкунии қиматро чи меноманд",
+          "right_key": "1",
+          "right_text": "ифода"
+        },
+        {
+          "left_key": "B",
+          "left_text": "Операндҳо метавонанд................ бошанд",
+          "right_key": "2",
+          "right_text": "Доимиҳо, тағйирёбандаҳо"
+        },
+        {
+          "left_key": "C",
+          "left_text": "Ҳамаи матн дар забони барномасозии С# бо чӣ навишта мешавад",
+          "right_key": "3",
+          "right_text": "алифбо"
+        },
+        {
+          "left_key": "D",
+          "left_text": "Шарҳҳо барои чӣ пешбини шудаанд",
+          "right_key": "4",
+          "right_text": "барои сабт тавзеҳоти барнома"
+        },
+        {
+          "left_key": "E",
+          "left_text": "Барои дарёфти дарозии массив дар С# кадом хусусият истифода мешавад?",
+          "right_key": "5",
+          "right_text": "length"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "question": "Дар асоси савоҳои зерин ҷавобҳои мувофиқро ёбед",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "Оператор чиро дар бар мегирад",
+          "right_key": "1",
+          "right_text": "тавсифи пурраи баъзе амалҳо, додаҳо ё унсури барнома"
+        },
+        {
+          "left_key": "B",
+          "left_text": "Як ё зиёда аломате, ки амалиёти бо операндҳо гузаронидашударо муайян мекунад, чӣ ном дорад",
+          "right_key": "2",
+          "right_text": "аломати амалиёт"
+        },
+        {
+          "left_key": "C",
+          "left_text": "Бузургиҳои ивазнашавандаро чӣ меноманд",
+          "right_key": "3",
+          "right_text": "литерал ё доимиҳо"
+        },
+        {
+          "left_key": "D",
+          "left_text": "Литералҳои бутун дар кадом систамаи ҳисобкуни нишон дода мешаванд",
+          "right_key": "4",
+          "right_text": "даҳӣ ва шонздаҳӣ"
+        },
+        {
+          "left_key": "E",
+          "left_text": "Барои шарҳ гузоштани як сатр дар С# кадом аломатҳо истифода мешавад?",
+          "right_key": "5",
+          "right_text": "//"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "question": "Дар асоси савоҳои зерин ҷавобҳои мувофиқро ёбед",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "Ин амал == чӣ ном дорад?",
+          "right_key": "1",
+          "right_text": "баробар будани ду операндро муқоиса мекунад"
+        },
+        {
+          "left_key": "B",
+          "left_text": "Амалҳои бинарӣ бо чанд операнд иҷро мешаванд",
+          "right_key": "2",
+          "right_text": "2"
+        },
+        {
+          "left_key": "C",
+          "left_text": "Амалҳои унарӣ бо чанд операнд иҷро мешаванд",
+          "right_key": "3",
+          "right_text": "1"
+        },
+        {
+          "left_key": "D",
+          "left_text": "Амали мазкур & чӣ ном дорад",
+          "right_key": "4",
+          "right_text": "Зарби мантиқӣ"
+        },
+        {
+          "left_key": "E",
+          "left_text": "Кадоме аз инҳо навъи маълумоти бутун дар С# мебошад?",
+          "right_key": "5",
+          "right_text": "int"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "question": "Дар асоси савоҳои зерин ҷавобҳои мувофиқро ёбед",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "Амали z+=y чӣ тавр фаҳмида мешавад",
+          "right_key": "1",
+          "right_text": "бахшидани қимати y ба z"
+        },
+        {
+          "left_key": "B",
+          "left_text": "Ҳамаи матнҳо дар забони барномасозӣ бо чӣ навишта мешавад",
+          "right_key": "2",
+          "right_text": "бо алифбо"
+        },
+        {
+          "left_key": "C",
+          "left_text": "Дар забони C# кадоме аломатҳои алифборо истифода мебаранд",
+          "right_key": "3",
+          "right_text": "аломатҳои махсус"
+        },
+        {
+          "left_key": "D",
+          "left_text": "Амалиётҳое, ки аз рӯи ду операнд иҷро мешаванд, чи ном дорад.",
+          "right_key": "4",
+          "right_text": "бинарӣ"
+        },
+        {
+          "left_key": "E",
+          "left_text": "Барои ба экрани консол баровардани матн дар С# кадом фармон истифода мешавад?",
+          "right_key": "5",
+          "right_text": "Consol.WriteLine()"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "question": "Дар асоси савоҳои зерин ҷавобҳои мувофиқро ёбед",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "Тағйирёбанда гуфта чиро меноманд ?",
+          "right_key": "1",
+          "right_text": "майдони хотирае мебошад, ки барои нигоҳ доштани маълумоти намуди муайян пешбинӣ шудааст"
+        },
+        {
+          "left_key": "B",
+          "left_text": "Номи тағйирёбанда барои чӣ пешбинӣ шудааст",
+          "right_key": "2",
+          "right_text": "барои муроҷиат кардан ба майдони хотира, ки дар он қимат ногоҳ дошта мешавад"
+        },
+        {
+          "left_key": "C",
+          "left_text": "Блок гуфта чиро меноманд?",
+          "right_key": "3",
+          "right_text": "Рамзест, ки дар дохили қавси фигуравӣ гирифта шудааст"
+        },
+        {
+          "left_key": "D",
+          "left_text": "Намуди дододашудаи int ба кадом намуд дохил мешавад",
+          "right_key": "4",
+          "right_text": "бутун"
+        },
+        {
+          "left_key": "E",
+          "left_text": "Забони барномасозии С# аз ҷониби кадом ширкат таҳия шудааст?",
+          "right_key": "5",
+          "right_text": "Microsoft"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "question": "Дар асоси савоҳои зерин ҷавобҳои мувофиқро ёбед",
+      "type": "matching",
+      "pairs": [
+        {
+          "left_key": "A",
+          "left_text": "Функсияи рекурсивӣ чист?",
+          "right_key": "1",
+          "right_text": "Сохторест, ки дар он функсия худро даъват мекунад."
+        },
+        {
+          "left_key": "B",
+          "left_text": "Хусусияти асосии константҳо дар чӣ аст",
+          "right_key": "2",
+          "right_text": "Қимати онҳо фақат як маротиба муқаррар карда мешавад"
+        },
+        {
+          "left_key": "C",
+          "left_text": "Элементҳои идоракуниро дар куҷо ҷойгир мекунанд",
+          "right_key": "3",
+          "right_text": "Дар форма"
+        },
+        {
+          "left_key": "D",
+          "left_text": "Матни барномаро дар дохили кадом элементи идоракуни менависанд",
+          "right_key": "4",
+          "right_text": "Button"
+        },
+        {
+          "left_key": "E",
+          "left_text": "Барои эълон кардани массиви ададҳои бутун дар C# чи истифода бурда мешавад?",
+          "right_key": "5",
+          "right_text": "in[] arr"
+        }
+      ]
+    }
+  ]
+}
