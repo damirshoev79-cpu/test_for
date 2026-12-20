@@ -34,8 +34,8 @@
   {
       "id": "6",
       "name": "Архитектура",
-      "teacher" : "tests/arkhitekturai_nih_140.json",
-      "url": ""
+      "teacher" : "",
+      "url": "https://damirshoev79-cpu.github.io/test_for/tests/arkhitekturai_nih_140.json"
     },
   ],
 }
