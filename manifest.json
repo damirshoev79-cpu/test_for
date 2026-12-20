@@ -31,11 +31,11 @@
       "teacher" : "Кадамшоев Н.У",
       "url": "https://damirshoev79-cpu.github.io/test_for/tests/c_sharp_142.json"
     },
-    {
+  {
       "id": "6",
       "name": "Архитектура",
-      "teacher" : "Гадоев.Н",
-      "url": "https://damirshoev79-cpu.github.io/test_for/tests/arkhitekturai_nih_140.json"
+      "teacher" : "",
+      "url": ""
     },
   ],
 }
