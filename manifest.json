@@ -34,7 +34,7 @@
   {
       "id": "6",
       "name": "Архитектура",
-      "teacher" : "",
+      "teacher" : "tests/arkhitekturai_nih_140.json",
       "url": ""
     },
   ],
